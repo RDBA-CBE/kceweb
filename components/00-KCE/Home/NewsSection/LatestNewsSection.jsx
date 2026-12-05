@@ -522,8 +522,34 @@ export default function LatestNewsSection() {
 
 const featuredStories = [
 
-
-
+{
+  month: 'DEC',
+  day: '12',
+  title: 'One Day Faculty Development Programme on AI Tools for Academics and Research at KCE',
+  url: 'https://learn.kce.ac.in/one-day-faculty-development-programme-on-ai-tools-for-academics-and-research-at-kce/',
+  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/AI-tools-819x1024.jpg',
+},
+{
+  month: 'DEC',
+  day: '03',
+  title: 'Seminar on Beyond Coding: The Skills That Will Make You a Valuable Engineer in the AI Era at KCE',
+  url: 'https://learn.kce.ac.in/seminar-on-beyond-coding-the-skills-that-will-make-you-a-valuable-engineer-in-the-ai-era-at-kce/',
+  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/cyber-819x1024.jpg',
+},
+{
+  month: 'DEC',
+  day: '05',
+  title: 'One Day Partial Industry Delivery on Computer Networks at KCE',
+  url: 'https://learn.kce.ac.in/one-day-partial-industry-delivery-on-computer-networks-at-kce/',
+  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/cse-network-819x1024.jpg',
+},
+{
+  month: 'NOV',
+  day: '13',
+  title: 'KCE Honoured with the Awareness Advocate Award at IEEE Returning Mothers Conference 2026',
+  url: 'https://learn.kce.ac.in/kce-honoured-with-the-awareness-advocate-award-at-ieee-returning-mothers-conference-2026/',
+  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/awareness-819x1024.jpg',
+},
 {
   month: 'OCT',
   day: '10',
