@@ -722,10 +722,10 @@ const eventsData = [
   url: 'https://learn.kce.ac.in/sangamam-2026-grand-alumni-meet-at-karpagam-college-of-engineering/',
 },       
    {
-  month: 'NOV',
-  day: '12',
-  title: 'IdeaForge and Cyber Nova Club Inauguration at KCE ',
-  url: 'https://learn.kce.ac.in/sangamam-2026-grand-alumni-meet-at-karpagam-college-of-engineering/',
+  month: 'DEC',
+  day: '10',
+  title: 'ITAKSHAK 26: National Level Management Fest at Karpagam College of Engineering',
+  url: 'https://learn.kce.ac.in/takshak-26-national-level-management-fest-at-karpagam-college-of-engineering/',
 },  
 ];
 
