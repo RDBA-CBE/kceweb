@@ -25,6 +25,7 @@ export default function HeroSection() {
       {/* Background image slider */}
       <BackgroundSlider
         images={[
+          { src: "/images/kce/home/banner/banner-23.webp", link: "https://learn.kce.ac.in/takshak-26-national-level-management-fest-at-karpagam-college-of-engineering/" },
           { src: "/images/kce/home/banner/banner-n1.webp", link: "https://learn.kce.ac.in/sangamam-2026-grand-alumni-meet-at-karpagam-college-of-engineering/" },
           //  { src: "/images/kce/home/banner/banner-21.webp", link: "https://learn.kce.ac.in/seminar-on-semiconductor-technology-for-5g-and-6g-communications/" },
           //  { src: "/images/kce/home/banner/banner-20.webp", link: "https://learn.kce.ac.in/freshers-day-2026-live-in-concert/" },
