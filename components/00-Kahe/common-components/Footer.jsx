@@ -46,11 +46,17 @@ const Footer = () => {
         target: "_blank",
       },
       { label: "Audit Report", href: "/audit-report/" },
+        {
+        label: "Campus Security Audit Checklist",
+        href: "https://learn.kce.ac.in/wp-content/uploads/2026/12/CAMPUS-SECURITY-AUDIT-CHECKLIST-Signed-1.pdf",
+        target: "_blank",
+      },
       {
         label: "Handbook on Basics of Cyber Hygiene",
         href: "https://learn.kce.ac.in/uploads/2025/09/4580600_A_Handbook_on_Basics_of_Cyber_Hygiene.pdf",
         target: "_blank",
       },
+     
     ],
   };
 
