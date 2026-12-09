@@ -522,13 +522,13 @@ export default function LatestNewsSection() {
 
 const featuredStories = [
 
-{
-  month: 'DEC',
-  day: '12',
-  title: 'One Day Faculty Development Programme on AI Tools for Academics and Research at KCE',
-  url: 'https://learn.kce.ac.in/one-day-faculty-development-programme-on-ai-tools-for-academics-and-research-at-kce/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/AI-tools-819x1024.jpg',
-},
+// {
+//   month: 'DEC',
+//   day: '12',
+//   title: 'One Day Faculty Development Programme on AI Tools for Academics and Research at KCE',
+//   url: 'https://learn.kce.ac.in/one-day-faculty-development-programme-on-ai-tools-for-academics-and-research-at-kce/',
+//   image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/AI-tools-819x1024.jpg',
+// },
 {
   month: 'DEC',
   day: '03',
@@ -741,18 +741,44 @@ const featuredStories = [
   ==================================================== */
 
 const eventsData = [
+  {
+    month: 'DEC',
+    day: '23',
+    title: 'ROBODRONES 2026: Robotics and Drone Technology Hackathon',
+    url: 'https://learn.kce.ac.in/robodrones-hackathon-2026/',
+},
    {
   month: 'DEC',
   day: '19',
   title: 'Sangamam 2026 - Grand Alumni Meet at Karpagam College of Engineering ',
   url: 'https://learn.kce.ac.in/sangamam-2026-grand-alumni-meet-at-karpagam-college-of-engineering/',
-},       
+}, 
+{
+    month: 'DEC',
+    day: '12',
+    title: 'One Day Faculty Development Programme on AI Tools for Academics and Research',
+    url: 'https://learn.kce.ac.in/ai-tools-for-academics-and-research/',
+},      
    {
   month: 'DEC',
   day: '10',
   title: 'ITAKSHAK 26: National Level Management Fest at Karpagam College of Engineering',
   url: 'https://learn.kce.ac.in/takshak-26-national-level-management-fest-at-karpagam-college-of-engineering/',
-},  
+}, 
+
+{
+    month: 'DEC',
+    day: '09',
+    title: 'Career Awareness Programme on Insights into Disruptive Technologies',
+    url: 'https://learn.kce.ac.in/insights-into-disruptive-technologies/',
+},
+{
+    month: 'DEC',
+    day: '08',
+    title: 'Faculty Development Programme on 360° Faculty Excellence',
+    url: 'https://learn.kce.ac.in/360-faculty-excellence/',
+},
+
 ];
 
 

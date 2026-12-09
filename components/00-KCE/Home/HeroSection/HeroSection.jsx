@@ -25,6 +25,7 @@ export default function HeroSection() {
       {/* Background image slider */}
       <BackgroundSlider
         images={[
+          { src: "/images/kce/home/banner/banner-24.webp", link: "https://learn.kce.ac.in/robodrones-hackathon-2026/" },
           { src: "/images/kce/home/banner/banner-23.webp", link: "https://learn.kce.ac.in/takshak-26-national-level-management-fest-at-karpagam-college-of-engineering/" },
           { src: "/images/kce/home/banner/banner-n1.webp", link: "https://learn.kce.ac.in/sangamam-2026-grand-alumni-meet-at-karpagam-college-of-engineering/" },
           //  { src: "/images/kce/home/banner/banner-21.webp", link: "https://learn.kce.ac.in/seminar-on-semiconductor-technology-for-5g-and-6g-communications/" },
@@ -38,7 +39,7 @@ export default function HeroSection() {
           //  { src: "/images/kce/home/banner/banner-13.webp", link: "https://learn.kce.ac.in/aloha-novah-2026/" }, 
           //  { src: "/images/kce/home/banner/banner-12.webp", link: "https://learn.kce.ac.in/one-week-atal-offline-fdp-on-ai-driven-quantum-computing/" },   
           //  { src: "/images/kce/home/banner/banner-11.webp", link: "https://learn.kce.ac.in/inaugural-of-cyber-security-clubs-awareness-programme-on-women-cyber-safety/" },   
-          "/images/kce/home/banner/kce-b1.png",          
+         // "/images/kce/home/banner/kce-b1.png",          
           "/images/kce/home/banner/kce-b2.png",
           // "/images/kce/home/banner/b1.jpg",
           // "/images/kce/home/banner/banner-img2.webp",
