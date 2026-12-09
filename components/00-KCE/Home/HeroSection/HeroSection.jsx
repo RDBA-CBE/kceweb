@@ -41,7 +41,7 @@ export default function HeroSection() {
           //  { src: "/images/kce/home/banner/banner-11.webp", link: "https://learn.kce.ac.in/inaugural-of-cyber-security-clubs-awareness-programme-on-women-cyber-safety/" },   
          // "/images/kce/home/banner/kce-b1.png",          
           "/images/kce/home/banner/kce-b2.png",
-          // "/images/kce/home/banner/b1.jpg",
+           "/images/kce/home/banner/b1.jpg",
           // "/images/kce/home/banner/banner-img2.webp",
           // "/images/kce/home/banner/banner-img3.webp",
           // "/images/kce/home/banner/banner-img5.webp",
