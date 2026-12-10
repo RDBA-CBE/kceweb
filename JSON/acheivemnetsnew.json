@@ -97,11 +97,18 @@
         "https://www.instagram.com/p/DaMmDlYE9yI/?img_index=3"
       ],
       "image": "/images/kce/home/student-achievements/new/HAIL_2026_Hexaware_AI_Innovation_League..jpg"
+    },
+     {
+      "id": 11,
+      "title": "Assembly Constituency Level Essay Writing and College Level Competitions",
+      "category": "STUDENT",   
+      
+      "image": "/images/kce/home/student-achievements/c-level-winners.webp"
     }
   ],
   "faculty": [
     {
-      "id": 8,
+      "id": 1,
       "title": "NPTEL Achievements",
       "category": "FACULTY",
       "link": "https://www.instagram.com/p/DZhrLCazxge/",
