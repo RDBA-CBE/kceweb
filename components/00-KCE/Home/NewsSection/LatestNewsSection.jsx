@@ -758,7 +758,13 @@ const eventsData = [
     day: '12',
     title: 'One Day Faculty Development Programme on AI Tools for Academics and Research',
     url: 'https://learn.kce.ac.in/ai-tools-for-academics-and-research/',
-},      
+},   
+{
+    month: 'DEC',
+    day: '11',
+    title: 'Webinar on Enabling RAG-Powered Chatbots Using Intel AI Tools',
+    url: 'https://learn.kce.ac.in/webinar-on-enabling-rag-powered-chatbots-using-intel-ai-tools/',
+},   
    {
   month: 'DEC',
   day: '10',
@@ -768,16 +774,11 @@ const eventsData = [
 
 {
     month: 'DEC',
-    day: '09',
-    title: 'Career Awareness Programme on Insights into Disruptive Technologies',
-    url: 'https://learn.kce.ac.in/insights-into-disruptive-technologies/',
+    day: '10',
+    title: 'Technical Seminar on Evolution of Technology and Modern Semiconductor Advancements',
+    url: 'https://learn.kce.ac.in/technical-seminar-on-evolution-of-technology-and-modern-semiconductor-advancements/',
 },
-{
-    month: 'DEC',
-    day: '08',
-    title: 'Faculty Development Programme on 360° Faculty Excellence',
-    url: 'https://learn.kce.ac.in/360-faculty-excellence/',
-},
+
 
 ];
 

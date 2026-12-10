@@ -5,6 +5,10 @@ import styles from "./StudentsAchievements.module.css";
 import AchievementCard from "./AchievementCard";
 
 const achievementsData = [
+   {
+    title: "KCE Students Excel in Assembly Constituency Level Essay Writing and College Level Competitions",
+    img: "/images/kce/home/student-achievements/c-level-winners.webp",
+  },
   {
     title: "Gold Medal Winner – Haryana Men’s Boxing Tournament",
     img: "/images/kce/home/student-achievements/Haryana-Boxing-Mens-ournament.webp",
