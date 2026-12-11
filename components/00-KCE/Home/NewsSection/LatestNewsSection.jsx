@@ -530,6 +530,24 @@ const featuredStories = [
 //   image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/AI-tools-819x1024.jpg',
 // },
 {
+    month: 'DEC',
+    day: '10',
+    title:
+        'TAKSHAK 26: National Level Management Fest at Karpagam College of Engineering',
+    url:
+        'https://learn.kce.ac.in/takshak-26-national-level-management-fest-at-karpagam-college-of-engineering/',
+    image: '', // Add featured image URL
+},
+{
+    month: 'DEC',
+    day: '10',
+    title:
+        'Technical Seminar on Evolution of Technology and Modern Semiconductor Advancements',
+    url:
+        'https://learn.kce.ac.in/technical-seminar-on-evolution-of-technology-and-modern-semiconductor-advancements/',
+    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/evolution-819x1024.jpg',
+},
+{
   month: 'DEC',
   day: '03',
   title: 'Seminar on Beyond Coding: The Skills That Will Make You a Valuable Engineer in the AI Era at KCE',
@@ -686,52 +704,6 @@ const featuredStories = [
   },
 
 
-  {
-    month: 'SEP',
-    day: '11',
-    title:
-      'YUVA 2026 – Industry Expert Talk by Mr. Sathiyan Kaliyamoorthy',
-    url:
-      'https://learn.kce.ac.in/yuva-2026-industry-expert-talk-by-mr-sathiyan-kaliyamoorthy/',
-    image:
-      'https://learn.kce.ac.in/wp-content/uploads/2026/09/Industry-Expert-Talk-683x1024.jpeg', // Add featured image URL
-  },
-
-  {
-    month: 'SEP',
-    day: '11',
-    title:
-      'YUVA 2026 – Motivational Session by Dr. N. Rajeshkumar',
-    url:
-      'https://learn.kce.ac.in/yuva-2026-motivational-session-by-dr-n-rajeshkumar/',
-    image:
-      'https://learn.kce.ac.in/wp-content/uploads/2026/09/Motivational-Session-683x1024.jpeg', // Add featured image URL
-  },
-
-  {
-    month: 'SEP',
-    day: '11',
-    title:
-      'Career Pathways – Connecting Education, Skills and Future Opportunities',
-    url:
-      'https://learn.kce.ac.in/career-pathways-connecting-education-skills-and-future-opportunities/',
-    image:
-      'https://learn.kce.ac.in/wp-content/uploads/2026/09/Career-Pathways-819x1024.jpeg', // Add featured image URL
-  },
-
-  {
-    month: 'SEP',
-    day: '11',
-    title:
-      'YUVA 2026 – First Year B.E./B.Tech. Induction Programme',
-    url:
-      'https://learn.kce.ac.in/yuva-2026-first-year-b-e-b-tech-induction-programme-sep11/',
-    image:
-      'https://learn.kce.ac.in/wp-content/uploads/2026/09/kalai-819x1024.jpeg', // Add featured image URL
-  },
-
-   
-
 
 
 ];
@@ -741,6 +713,12 @@ const featuredStories = [
   ==================================================== */
 
 const eventsData = [
+  {
+    month: 'FEB',
+    day: '19',
+    title: 'Mexhibit 2027 (15th Edition): National Level Project Model Display Contest',
+    url: 'https://learn.kce.ac.in/mexhibit-2027-national-level-project-contest/',
+},
   {
     month: 'DEC',
     day: '23',
@@ -755,30 +733,34 @@ const eventsData = [
 }, 
 {
     month: 'DEC',
+    day: '14',
+    title: 'Workshop on Thermal Science Principles in Renewable Energy Systems and Sustainable Energy Technologies',
+    url: 'https://learn.kce.ac.in/thermal-science-renewable-energy-workshop/',
+},
+{
+    month: 'DEC',
     day: '12',
     title: 'One Day Faculty Development Programme on AI Tools for Academics and Research',
     url: 'https://learn.kce.ac.in/ai-tools-for-academics-and-research/',
-},   
+}, 
+{
+    month: 'DEC',
+    day: '11',
+    title: 'Workshop on Demystifying the Java Collections',
+    url: 'https://learn.kce.ac.in/workshop-on-demystifying-the-java-collections/',
+},
+{
+    month: 'DEC',
+    day: '11',
+    title: 'MoU Signing with MECHPRO Technologies',
+    url: 'https://learn.kce.ac.in/kce-mou-signing-mechpro-technologies/',
+},  
 {
     month: 'DEC',
     day: '11',
     title: 'Webinar on Enabling RAG-Powered Chatbots Using Intel AI Tools',
     url: 'https://learn.kce.ac.in/webinar-on-enabling-rag-powered-chatbots-using-intel-ai-tools/',
 },   
-   {
-  month: 'DEC',
-  day: '10',
-  title: 'ITAKSHAK 26: National Level Management Fest at Karpagam College of Engineering',
-  url: 'https://learn.kce.ac.in/takshak-26-national-level-management-fest-at-karpagam-college-of-engineering/',
-}, 
-
-{
-    month: 'DEC',
-    day: '10',
-    title: 'Technical Seminar on Evolution of Technology and Modern Semiconductor Advancements',
-    url: 'https://learn.kce.ac.in/technical-seminar-on-evolution-of-technology-and-modern-semiconductor-advancements/',
-},
-
 
 ];
 
