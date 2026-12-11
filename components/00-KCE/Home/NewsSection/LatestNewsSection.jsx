@@ -522,13 +522,6 @@ export default function LatestNewsSection() {
 
 const featuredStories = [
 
-// {
-//   month: 'DEC',
-//   day: '12',
-//   title: 'One Day Faculty Development Programme on AI Tools for Academics and Research at KCE',
-//   url: 'https://learn.kce.ac.in/one-day-faculty-development-programme-on-ai-tools-for-academics-and-research-at-kce/',
-//   image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/AI-tools-819x1024.jpg',
-// },
 {
     month: 'DEC',
     day: '10',
@@ -536,7 +529,7 @@ const featuredStories = [
         'TAKSHAK 26: National Level Management Fest at Karpagam College of Engineering',
     url:
         'https://learn.kce.ac.in/takshak-26-national-level-management-fest-at-karpagam-college-of-engineering/',
-    image: '', // Add featured image URL
+    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/takshak-1024x724.jpg', // Add featured image URL
 },
 {
     month: 'DEC',
