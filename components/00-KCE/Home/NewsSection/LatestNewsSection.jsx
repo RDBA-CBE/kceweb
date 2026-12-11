@@ -522,13 +522,6 @@ export default function LatestNewsSection() {
 
 const featuredStories = [
 
-// {
-//   month: 'DEC',
-//   day: '12',
-//   title: 'One Day Faculty Development Programme on AI Tools for Academics and Research at KCE',
-//   url: 'https://learn.kce.ac.in/one-day-faculty-development-programme-on-ai-tools-for-academics-and-research-at-kce/',
-//   image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/AI-tools-819x1024.jpg',
-// },
 {
     month: 'DEC',
     day: '10',
