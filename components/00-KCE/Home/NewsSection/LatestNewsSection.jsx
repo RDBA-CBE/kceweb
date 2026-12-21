@@ -193,7 +193,7 @@ const FeaturedNewsSlider = ({ stories }) => {
 
         <div className="featured-slider-heading-content">
 
-       
+
 
         </div>
 
@@ -348,11 +348,10 @@ const FeaturedNewsSlider = ({ stories }) => {
           <span
             className="featured-slider-progress-value"
             style={{
-              width: `${
-                ((activeIndex + 1) /
-                  stories.length) *
+              width: `${((activeIndex + 1) /
+                stories.length) *
                 100
-              }%`,
+                }%`,
             }}
           />
 
@@ -445,7 +444,7 @@ const NewsList = ({ events }) => {
 
   return (
     <div className="news-list-sidebar">
-      <div className="events-heading-area">       
+      <div className="events-heading-area">
 
         <h3 className="events-title">
           Upcoming Events
@@ -453,9 +452,8 @@ const NewsList = ({ events }) => {
       </div>
 
       <div
-        className={`ticker-wrapper ${
-          shouldAnimate ? "has-animation" : "no-animation"
-        }`}
+        className={`ticker-wrapper ${shouldAnimate ? "has-animation" : "no-animation"
+          }`}
       >
         {shouldAnimate ? (
           <div className="ticker-track">
@@ -520,242 +518,275 @@ export default function LatestNewsSection() {
      ALL FEATURED NEWS
   ==================================================== */
 
-const featuredStories = [
+  const featuredStories = [
 
-{
-    month: 'DEC',
-    day: '10',
-    title:
+    {
+      month: 'DEC',
+      day: '21',
+      title:
+        'Guest Lecture on Digital Twins: Creating Virtual Worlds of Real-Life Systems at KCE',
+      url:
+        'https://learn.kce.ac.in/digital-twins-guest-lecture-2026/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/digitalwins-819x1024.webp', // Add featured image URL
+    },
+    {
+      month: 'DEC',
+      day: '21',
+      title:
+        'Workshop on Ethics in Research at Karpagam College of Engineering',
+      url:
+        'https://learn.kce.ac.in/ethics-in-research-workshop-2026/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/ethics-819x1024.webp', // Add featured image URL
+    },
+    {
+      month: 'DEC',
+      day: '21',
+      title:
+        'Karpagam College of Engineering Announces MoU with EC-Council',
+      url:
+        'https://learn.kce.ac.in/kce-mou-with-ec-council/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/ec-council-827x1024.webp', // Add featured image URL
+    },
+    {
+      month: 'DEC',
+      day: '10',
+      title:
         'TAKSHAK 26: National Level Management Fest at Karpagam College of Engineering',
-    url:
+      url:
         'https://learn.kce.ac.in/takshak-26-national-level-management-fest-at-karpagam-college-of-engineering/',
-    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/takshak-1024x724.jpg', // Add featured image URL
-},
-{
-    month: 'DEC',
-    day: '10',
-    title:
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/takshak-1024x724.jpg', // Add featured image URL
+    },
+    {
+      month: 'DEC',
+      day: '10',
+      title:
         'Technical Seminar on Evolution of Technology and Modern Semiconductor Advancements',
-    url:
+      url:
         'https://learn.kce.ac.in/technical-seminar-on-evolution-of-technology-and-modern-semiconductor-advancements/',
-    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/evolution-819x1024.jpg',
-},
-{
-  month: 'DEC',
-  day: '03',
-  title: 'Seminar on Beyond Coding: The Skills That Will Make You a Valuable Engineer in the AI Era at KCE',
-  url: 'https://learn.kce.ac.in/seminar-on-beyond-coding-the-skills-that-will-make-you-a-valuable-engineer-in-the-ai-era-at-kce/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/cyber-819x1024.jpg',
-},
-{
-  month: 'DEC',
-  day: '05',
-  title: 'One Day Partial Industry Delivery on Computer Networks at KCE',
-  url: 'https://learn.kce.ac.in/one-day-partial-industry-delivery-on-computer-networks-at-kce/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/cse-network-819x1024.jpg',
-},
-{
-  month: 'NOV',
-  day: '13',
-  title: 'KCE Honoured with the Awareness Advocate Award at IEEE Returning Mothers Conference 2026',
-  url: 'https://learn.kce.ac.in/kce-honoured-with-the-awareness-advocate-award-at-ieee-returning-mothers-conference-2026/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/awareness-819x1024.jpg',
-},
-{
-  month: 'OCT',
-  day: '10',
-  title: 'SPOTKANIC ’26 – Alumni Meet for the Class of 2010 | School of Management Studies',
-  url: 'https://learn.kce.ac.in/spotkanic-26-alumni-meet-2010-school-of-management/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-12-at-9.39.23-AM.jpeg',
-},
-{
-  month: 'OCT',
-  day: '09',
-  title: 'IEEE Day Celebration 2026 – IEEE Connect: Igniting Connections, Shaping Tomorrow.',
-  url: 'https://learn.kce.ac.in/ieee-day-celebration-connect-igniting-connections-shaping-tomorrow-2026/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/10/ieee-day.jpeg',
-},
-{
-  month: 'OCT',
-  day: '07',
-  title: 'AI-Enabled Virtual Labs: Transforming Experiential Learning for the Future',
-  url: 'https://learn.kce.ac.in/ai-enabled-virtual-labs-transforming-experiential-learning-for-the-future/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-07-at-10.08.05-AM-819x1024.jpeg',
-},
-{
-  month: 'OCT',
-  day: '06',
-  title: 'IEEE Day Celebration 2026 – From Campus to Global Community: The IEEE Journey',
-  url: 'https://learn.kce.ac.in/ieee-day-celebration-2026-from-campus-to-global-community/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/10/ieee-day-celeb.jpg',
-},
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/evolution-819x1024.jpg',
+    },
+    {
+      month: 'DEC',
+      day: '03',
+      title: 'Seminar on Beyond Coding: The Skills That Will Make You a Valuable Engineer in the AI Era at KCE',
+      url: 'https://learn.kce.ac.in/seminar-on-beyond-coding-the-skills-that-will-make-you-a-valuable-engineer-in-the-ai-era-at-kce/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/cyber-819x1024.jpg',
+    },
+    {
+      month: 'DEC',
+      day: '05',
+      title: 'One Day Partial Industry Delivery on Computer Networks at KCE',
+      url: 'https://learn.kce.ac.in/one-day-partial-industry-delivery-on-computer-networks-at-kce/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/cse-network-819x1024.jpg',
+    },
+    {
+      month: 'NOV',
+      day: '13',
+      title: 'KCE Honoured with the Awareness Advocate Award at IEEE Returning Mothers Conference 2026',
+      url: 'https://learn.kce.ac.in/kce-honoured-with-the-awareness-advocate-award-at-ieee-returning-mothers-conference-2026/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/awareness-819x1024.jpg',
+    },
+    {
+      month: 'OCT',
+      day: '10',
+      title: 'SPOTKANIC ’26 – Alumni Meet for the Class of 2010 | School of Management Studies',
+      url: 'https://learn.kce.ac.in/spotkanic-26-alumni-meet-2010-school-of-management/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-12-at-9.39.23-AM.jpeg',
+    },
+    {
+      month: 'OCT',
+      day: '09',
+      title: 'IEEE Day Celebration 2026 – IEEE Connect: Igniting Connections, Shaping Tomorrow.',
+      url: 'https://learn.kce.ac.in/ieee-day-celebration-connect-igniting-connections-shaping-tomorrow-2026/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/10/ieee-day.jpeg',
+    },
+    {
+      month: 'OCT',
+      day: '07',
+      title: 'AI-Enabled Virtual Labs: Transforming Experiential Learning for the Future',
+      url: 'https://learn.kce.ac.in/ai-enabled-virtual-labs-transforming-experiential-learning-for-the-future/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-07-at-10.08.05-AM-819x1024.jpeg',
+    },
+    {
+      month: 'OCT',
+      day: '06',
+      title: 'IEEE Day Celebration 2026 – From Campus to Global Community: The IEEE Journey',
+      url: 'https://learn.kce.ac.in/ieee-day-celebration-2026-from-campus-to-global-community/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/10/ieee-day-celeb.jpg',
+    },
 
 
-{
-  month: 'OCT',
-  day: '01',
-  title: 'Seminar on Semiconductor Technology for 5G and 6G Communications',
-  url: 'https://learn.kce.ac.in/seminar-on-semiconductor-technology-for-5g-and-6g-communications/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/10/semi-con-819x1024.jpeg', // Add featured image URL
-},
+    {
+      month: 'OCT',
+      day: '01',
+      title: 'Seminar on Semiconductor Technology for 5G and 6G Communications',
+      url: 'https://learn.kce.ac.in/seminar-on-semiconductor-technology-for-5g-and-6g-communications/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/10/semi-con-819x1024.jpeg', // Add featured image URL
+    },
 
- {
-  month: 'SEP',
-  day: '26',
-  title: 'Freshers’ Day 2026 – Live in Concert',
-  url: 'https://learn.kce.ac.in/freshers-day-2026-live-in-concert/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-25-at-4.35.53-PM-819x1024.jpeg', // Add featured image URL
-},
-
-
-{
-  month: 'SEP',
-  day: '25',
-  title: 'PG Induction Programme – MBA 2026',
-  url: 'https://learn.kce.ac.in/pg-induction-programme-mba-2026/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-25-at-4.29.51-PM-819x1024.jpeg', // Add featured image URL
-},
-{
-  month: 'SEP',
-  day: '25',
-  title: 'NOVAH 2026 | PG Induction Programme for MCA 2026–2028',
-  url: 'https://learn.kce.ac.in/novah-2026-pg-induction-programme-for-mca-2026-2028/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/novah25-819x1024.jpeg', // Add featured image URL
-},
-
-{
-  month: 'SEP',
-  day: '24',
-  title: 'PG Induction Programme 2026 | ALOHA x NOVAH | KCE',
-  url: 'https://learn.kce.ac.in/pg-induction-programme-2026-aloha-x-novah-kce/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/pg-pr-1-819x1024.jpeg', // Add featured image URL
-},
-{
-  month: 'SEP',
-  day: '25',
-  title:
-    'The Big Bang Theory | 5th Installation Ceremony of Rotaract Club of KCE',
-  url:
-    'https://learn.kce.ac.in/the-big-bang-theory-5th-installation-ceremony-of-rotaract-club-of-kce/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/rotract-721x1024.jpeg', // Add featured image URL
-},
-{
-  month: 'SEP',
-  day: '25',
-  title: 'Hackverse 2.0 | External Hackathon by Department of CSE, KCE',
-  url:
-    'https://learn.kce.ac.in/hackverse-2-0-external-hackathon-by-department-of-cse-kce/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/hackverse-2-1024x682.jpeg', // Add featured image URL
-},
-{
-  month: 'SEP',
-  day: '23',
-  title: 'ALOHA 2026 & NOVAH 2026 – Inauguration of PG Programme 2026',
-  url:
-    'https://learn.kce.ac.in/aloha-2026-novah-2026-inauguration-of-pg-programme-2026/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/novah-819x1024.jpeg', // Add featured image URL
-},
-{
-  month: 'SEP',
-  day: '23',
-  title: 'ALOHA & NOVAH 2026',
-  url: 'https://learn.kce.ac.in/aloha-novah-2026/',
-  image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/novah1-1024x768.jpeg', // Add featured image URL
-},
+    {
+      month: 'SEP',
+      day: '26',
+      title: 'Freshers’ Day 2026 – Live in Concert',
+      url: 'https://learn.kce.ac.in/freshers-day-2026-live-in-concert/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-25-at-4.35.53-PM-819x1024.jpeg', // Add featured image URL
+    },
 
 
-{
-    month: 'SEP',
-    day: '21',
-    title:
-      'One-Week ATAL Offline FDP on AI-Driven Quantum Computing: Foundations and Real-World Applications',
-    url:
-      'https://learn.kce.ac.in/one-week-atal-offline-fdp-on-ai-driven-quantum-computing/',
-    image:
-      'https://learn.kce.ac.in/wp-content/uploads/2026/09/One-Week-ATAL-1024x768.jpeg', // Add featured image URL
-  },
- {
-    month: 'SEP',
-    day: '16',
-    title:
-      'Inaugural of Cyber Security Clubs & Awareness Programme on Women Cyber Safety',
-    url:
-      'https://learn.kce.ac.in/inaugural-of-cyber-security-clubs-awareness-programme-on-women-cyber-safety/',
-    image:
-      'https://learn.kce.ac.in/wp-content/uploads/2026/09/women-819x1024.jpeg', // Add featured image URL
-  },
-  // SEP 11
-{
-    month: 'SEP',
-    day: '11',
-    title:
-      'Hackverse 2.0 – External Hackathon',
-    url:
-      'https://learn.kce.ac.in/hackverse-2-0-external-hackathon/',
-    image:
-      'https://learn.kce.ac.in/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-20-at-11.45.42-AM-1.jpeg', // Add featured image URL
-  },
+    {
+      month: 'SEP',
+      day: '25',
+      title: 'PG Induction Programme – MBA 2026',
+      url: 'https://learn.kce.ac.in/pg-induction-programme-mba-2026/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-25-at-4.29.51-PM-819x1024.jpeg', // Add featured image URL
+    },
+    {
+      month: 'SEP',
+      day: '25',
+      title: 'NOVAH 2026 | PG Induction Programme for MCA 2026–2028',
+      url: 'https://learn.kce.ac.in/novah-2026-pg-induction-programme-for-mca-2026-2028/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/novah25-819x1024.jpeg', // Add featured image URL
+    },
+
+    {
+      month: 'SEP',
+      day: '24',
+      title: 'PG Induction Programme 2026 | ALOHA x NOVAH | KCE',
+      url: 'https://learn.kce.ac.in/pg-induction-programme-2026-aloha-x-novah-kce/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/pg-pr-1-819x1024.jpeg', // Add featured image URL
+    },
+    {
+      month: 'SEP',
+      day: '25',
+      title:
+        'The Big Bang Theory | 5th Installation Ceremony of Rotaract Club of KCE',
+      url:
+        'https://learn.kce.ac.in/the-big-bang-theory-5th-installation-ceremony-of-rotaract-club-of-kce/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/rotract-721x1024.jpeg', // Add featured image URL
+    },
+    {
+      month: 'SEP',
+      day: '25',
+      title: 'Hackverse 2.0 | External Hackathon by Department of CSE, KCE',
+      url:
+        'https://learn.kce.ac.in/hackverse-2-0-external-hackathon-by-department-of-cse-kce/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/hackverse-2-1024x682.jpeg', // Add featured image URL
+    },
+    {
+      month: 'SEP',
+      day: '23',
+      title: 'ALOHA 2026 & NOVAH 2026 – Inauguration of PG Programme 2026',
+      url:
+        'https://learn.kce.ac.in/aloha-2026-novah-2026-inauguration-of-pg-programme-2026/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/novah-819x1024.jpeg', // Add featured image URL
+    },
+    {
+      month: 'SEP',
+      day: '23',
+      title: 'ALOHA & NOVAH 2026',
+      url: 'https://learn.kce.ac.in/aloha-novah-2026/',
+      image: 'https://learn.kce.ac.in/wp-content/uploads/2026/09/novah1-1024x768.jpeg', // Add featured image URL
+    },
+
+
+    {
+      month: 'SEP',
+      day: '21',
+      title:
+        'One-Week ATAL Offline FDP on AI-Driven Quantum Computing: Foundations and Real-World Applications',
+      url:
+        'https://learn.kce.ac.in/one-week-atal-offline-fdp-on-ai-driven-quantum-computing/',
+      image:
+        'https://learn.kce.ac.in/wp-content/uploads/2026/09/One-Week-ATAL-1024x768.jpeg', // Add featured image URL
+    },
+    {
+      month: 'SEP',
+      day: '16',
+      title:
+        'Inaugural of Cyber Security Clubs & Awareness Programme on Women Cyber Safety',
+      url:
+        'https://learn.kce.ac.in/inaugural-of-cyber-security-clubs-awareness-programme-on-women-cyber-safety/',
+      image:
+        'https://learn.kce.ac.in/wp-content/uploads/2026/09/women-819x1024.jpeg', // Add featured image URL
+    },
+    // SEP 11
+    {
+      month: 'SEP',
+      day: '11',
+      title:
+        'Hackverse 2.0 – External Hackathon',
+      url:
+        'https://learn.kce.ac.in/hackverse-2-0-external-hackathon/',
+      image:
+        'https://learn.kce.ac.in/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-20-at-11.45.42-AM-1.jpeg', // Add featured image URL
+    },
 
 
 
 
-];
+  ];
 
   /* ====================================================
      UPCOMING EVENTS
   ==================================================== */
 
-const eventsData = [
-  {
-    month: 'FEB',
-    day: '19',
-    title: 'Mexhibit 2027 (15th Edition): National Level Project Model Display Contest',
-    url: 'https://learn.kce.ac.in/mexhibit-2027-national-level-project-contest/',
-},
-  {
-    month: 'DEC',
-    day: '23',
-    title: 'ROBODRONES 2026: Robotics and Drone Technology Hackathon',
-    url: 'https://learn.kce.ac.in/robodrones-hackathon-2026/',
-},
-   {
-  month: 'DEC',
-  day: '19',
-  title: 'Sangamam 2026 - Grand Alumni Meet at Karpagam College of Engineering ',
-  url: 'https://learn.kce.ac.in/sangamam-2026-grand-alumni-meet-at-karpagam-college-of-engineering/',
-}, 
-{
-    month: 'DEC',
-    day: '14',
-    title: 'Workshop on Thermal Science Principles in Renewable Energy Systems and Sustainable Energy Technologies',
-    url: 'https://learn.kce.ac.in/thermal-science-renewable-energy-workshop/',
-},
-{
-    month: 'DEC',
-    day: '12',
-    title: 'One Day Faculty Development Programme on AI Tools for Academics and Research',
-    url: 'https://learn.kce.ac.in/ai-tools-for-academics-and-research/',
-}, 
-{
-    month: 'DEC',
-    day: '11',
-    title: 'Workshop on Demystifying the Java Collections',
-    url: 'https://learn.kce.ac.in/workshop-on-demystifying-the-java-collections/',
-},
-{
-    month: 'DEC',
-    day: '11',
-    title: 'MoU Signing with MECHPRO Technologies',
-    url: 'https://learn.kce.ac.in/kce-mou-signing-mechpro-technologies/',
-},  
-{
-    month: 'DEC',
-    day: '11',
-    title: 'Webinar on Enabling RAG-Powered Chatbots Using Intel AI Tools',
-    url: 'https://learn.kce.ac.in/webinar-on-enabling-rag-powered-chatbots-using-intel-ai-tools/',
-},   
+  const eventsData = [
+    {
+      month: 'FEB',
+      day: '19',
+      title: 'Mexhibit 2027 (15th Edition): National Level Project Model Display Contest',
+      url: 'https://learn.kce.ac.in/mexhibit-2027-national-level-project-contest/',
+    },
+    {
+      month: 'DEC',
+      day: '23',
+      title: 'ROBODRONES 2026: Robotics and Drone Technology Hackathon',
+      url: 'https://learn.kce.ac.in/robodrones-hackathon-2026/',
+    },
+    {
+      month: 'DEC',
+      day: '22',
+      title: 'PromptCraft 2026: Think, Prompt, Innovate and Build at KCE',
+      url: 'https://learn.kce.ac.in/promptcraft-2026/',
+    },
+    {
+      month: 'DEC',
+      day: '19',
+      title: 'Sangamam 2026 - Grand Alumni Meet at Karpagam College of Engineering ',
+      url: 'https://learn.kce.ac.in/sangamam-2026-grand-alumni-meet-at-karpagam-college-of-engineering/',
+    },
+    {
+      month: 'DEC',
+      day: '14',
+      title: 'Workshop on Thermal Science Principles in Renewable Energy Systems and Sustainable Energy Technologies',
+      url: 'https://learn.kce.ac.in/thermal-science-renewable-energy-workshop/',
+    },
+    {
+      month: 'DEC',
+      day: '12',
+      title: 'One Day Faculty Development Programme on AI Tools for Academics and Research',
+      url: 'https://learn.kce.ac.in/ai-tools-for-academics-and-research/',
+    },
+    {
+      month: 'DEC',
+      day: '11',
+      title: 'Workshop on Demystifying the Java Collections',
+      url: 'https://learn.kce.ac.in/workshop-on-demystifying-the-java-collections/',
+    },
+    {
+      month: 'DEC',
+      day: '11',
+      title: 'MoU Signing with MECHPRO Technologies',
+      url: 'https://learn.kce.ac.in/kce-mou-signing-mechpro-technologies/',
+    },
+    {
+      month: 'DEC',
+      day: '11',
+      title: 'Webinar on Enabling RAG-Powered Chatbots Using Intel AI Tools',
+      url: 'https://learn.kce.ac.in/webinar-on-enabling-rag-powered-chatbots-using-intel-ai-tools/',
+    },
 
-];
+  ];
 
 
   /* ====================================================
@@ -775,7 +806,7 @@ const eventsData = [
 
 
         <h2 className="latest-news-heading">
-          Latest News 
+          Latest News
         </h2>
 
       </div>
