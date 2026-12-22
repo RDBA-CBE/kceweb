@@ -12,6 +12,8 @@ const MobileMenuList = ({ items, activeKeys, toggleKey, level = 1 }) => {
         <li key={i} className={item.children ? "has-submenu has-menu-child-item" : ""}>
           <Link
             href={item.link || "#"}
+            target={item.target ? item.target : "_self"}
+            rel={item.target === "_blank" ? "noopener noreferrer" : undefined}
             onClick={(e) => {
               if (item.children) {
                 e.preventDefault();

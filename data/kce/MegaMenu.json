@@ -12,7 +12,6 @@
       "hasMenuChild": true,
       "hasPositionStatic": true,
       "hasSideBanner": true,
-      
       "menuItems": [
         {
           "id": 1,
@@ -42,14 +41,14 @@
           "desc": "Learn more about KAHE overview.",
           "src": "/images/banner/co-men.png"
         },
-         {
+        {
           "id": 5,
           "title": "Center of Excellence",
           "link": "/center-of-excellence",
           "desc": "Learn more about KAHE overview.",
           "src": "/images/banner/co-men.png"
         },
-         {
+        {
           "id": 6,
           "title": "Accreditations",
           "link": "/accreditations",
@@ -78,7 +77,7 @@
           "title": "Department of Computer Science and Engineering",
           "link": "/department-of-computer-science-and-engineering/"
         },
-         {
+        {
           "id": 3,
           "title": "Department of Computer Science and Engineering (Cyber Security)",
           "link": "/department-of-computer-science-and-engineering-cyber-security/"
@@ -108,18 +107,17 @@
           "title": "Department of Artificial Intelligence and Data Science",
           "link": "/department-of-artificial-intelligence-and-data-science/"
         },
-        
-       {
+        {
           "id": 9,
           "title": "Department of Information Technology",
           "link": "/department-of-information-technology/"
         },
-         {
+        {
           "id": 10,
           "title": "Department of MBA",
           "link": "/department-of-management-studies/"
         },
-         {
+        {
           "id": 11,
           "title": "Department of MCA",
           "link": "/department-of-mca/"
@@ -129,24 +127,41 @@
           "title": "Department of Science and Humanities",
           "link": "/department-of-science-and-humanities/"
         }
-       
-        
-       
       ]
     },
-
     {
       "menuTitle": "KCE Faculty",
       "menuType": "kce-faculty",
       "link": "/kce-faculty"
     },
-
-     {
+    {
       "menuTitle": "AICTE IDEA Lab",
       "menuType": "aicte",
       "link": "/aicite-idea-lab"
     },
-   
+    {
+      "menuTitle": "NBA",
+      "menuType": "nba",
+      "link": "/#",
+      "hasMegamenu": true,
+      "hasMenuChild": true,
+      "hasPositionStatic": true,
+      "hasSideBanner": true,
+      "menuItems": [
+        {
+          "id": 1,
+          "title": "Department of Artificial Intelligence and Data Science",
+          "link": "https://enba.nbaind.org/SARTemplates/eSARUGTierICycle1V1SummaryPrint.aspx?Appid=11430&Progid=1456#",
+          "target": "_blank"
+        },
+        {
+          "id": 2,
+          "title": "Department of Computer Science and Engineering(Cyber Security)",
+          "link": "https://enba.nbaind.org/SARTemplates/eSARUGTierICycle1V1SummaryPrint.aspx?Appid=11430&Progid=1462#",
+          "target": "_blank"
+        }
+      ]
+    },
     {
       "menuTitle": "Research",
       "menuType": "research",
@@ -172,7 +187,7 @@
           "title": "Campus Clubs",
           "link": "/infrastructure/clubs/"
         },
-         {
+        {
           "id": 2,
           "title": "Professional Societies",
           "link": "/infrastructure/professional-societies/"
@@ -227,7 +242,7 @@
           "title": "Entrepreneurship",
           "link": "/infrastructure/entrepreneurship/"
         },
-         {
+        {
           "id": 13,
           "title": "Student welfare",
           "link": "/infrastructure/student-welfare/"
@@ -252,7 +267,7 @@
           "title": "Infrastructure",
           "link": "/infrastructure/"
         },
-         {
+        {
           "id": 18,
           "title": "Campus Tour",
           "link": "https://www.youtube.com/watch?v=uTIQvS38B4g&t=3s",
@@ -260,7 +275,6 @@
         }
       ]
     },
-  
     {
       "menuTitle": "Placement",
       "menuType": "placement",
@@ -297,8 +311,7 @@
           "desc": "Learn more about KAHE overview.",
           "src": "/images/banner/co-men.png"
         },
-
-         {
+        {
           "id": 4,
           "title": "Academics Internship",
           "link": "/academics-internship/",
@@ -369,7 +382,6 @@
           "desc": "Learn more about KAHE overview.",
           "src": "/images/banner/co-men.png"
         },
-
         {
           "id": 1,
           "title": "Instructions to the Candidates",

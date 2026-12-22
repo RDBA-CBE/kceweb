@@ -73,6 +73,8 @@ const MobileMenuNav = () => {
             >
               <Link
                 href={menu.link || "#"}
+                target={menu.target ? menu.target : "_self"}
+                rel={menu.target === "_blank" ? "noopener noreferrer" : undefined}
                 className={`${isOpen ? "open" : ""} ${!hasMegaMenu && "show-dd"}`}
                 onClick={(e) => {
                   if (hasMegaMenu && isMobile) {
