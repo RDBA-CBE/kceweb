@@ -50,9 +50,9 @@
 .quicklinks-header h2 {
   margin: 0;
   color: #ffffff;
-  font-size: clamp(22px, 2.2vw, 28px);
-  font-weight: 700;
-  letter-spacing: -0.2px;
+  font-family: inherit;
+  font-weight: 400;
+  text-transform: uppercase;
 }
 
 /* Full-width seamless row (no card boxes) */

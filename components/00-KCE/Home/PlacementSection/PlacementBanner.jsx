@@ -103,25 +103,40 @@ export default function PlacementBanner() {
 
   return (
     <>
-      <section style={{ background: '#e7e7e7' }}>
-        <div className="container">
-          {/* <h2>Training &amp; Placement</h2>
-          <p>
-            The placement cell takes immense effort in guiding the students
-            for their successful career. The college has active MoUs &amp;
-            Centers of Excellence with various industries. The college is
-            visited by multinational companies year after year and has a
-            strong placement record.
-          </p> */}
-          <img
-            src="/images/kce/home/placement.webp"
-            alt="KCE Training and Placement"
-            className="img-fluid"
-          />
+      <section className="placementIntro">
+        <div className="placementIntroInner">
+          <div className="placementIntroContent">
+            <span className="placementIntroBadge">
+              <span className="placementIntroDot" aria-hidden="true" />
+              Career Excellence
+            </span>
+            <h2>TRAINING &amp; PLACEMENT</h2>
+            <p>
+              The placement cell takes immense effort in guiding the students
+              for their successful career. The college has active MoUs &amp;
+              Centers of Excellence with various industries. The college is
+              visited by multinational companies year after year and has a
+              strong placement record.
+            </p>
+            <div className="placementIntroTags">
+              <span>Active Industry MoUs</span>
+              <span>Centers of Excellence</span>
+              <span>Global MNC Recruiters</span>
+            </div>
+          </div>
+
+          <div className="placementIntroMedia">
+            <img
+              src="/images/kce/home/placement.webp"
+              alt="KCE Training and Placement"
+              className="placementIntroImage"
+            />
+          </div>
         </div>
       </section>
 
-      <section
+      {/* Temporarily hidden — keep intro section visible */}
+      {/* <section
         ref={sectionRef}
         className={`placement ${inView ? "placement--visible" : ""}`}
       >
@@ -188,7 +203,7 @@ export default function PlacementBanner() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </>
   );
 }

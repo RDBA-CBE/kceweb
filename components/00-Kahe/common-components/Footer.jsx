@@ -46,7 +46,7 @@ const Footer = () => {
         target: "_blank",
       },
       { label: "Audit Report", href: "/audit-report/" },
-        {
+      {
         label: "Campus Security Audit Checklist",
         href: "https://learn.kce.ac.in/wp-content/uploads/2026/12/CAMPUS-SECURITY-AUDIT-CHECKLIST-Signed-1.pdf",
         target: "_blank",
@@ -56,19 +56,19 @@ const Footer = () => {
         href: "https://learn.kce.ac.in/uploads/2025/09/4580600_A_Handbook_on_Basics_of_Cyber_Hygiene.pdf",
         target: "_blank",
       },
-     
+
     ],
   };
 
   const INFO_ABOUT = {
     title: "INFORMATION ABOUT",
     links: [
-     // { label: "Our Campus", href: "/infrastructure/" },
-     // { label: "Cafeteria", href: "/infrastructure/cafeteria/" },
-     // { label: "Programmes Offered", href: "/courses-offered/" },
+      // { label: "Our Campus", href: "/infrastructure/" },
+      // { label: "Cafeteria", href: "/infrastructure/cafeteria/" },
+      // { label: "Programmes Offered", href: "/courses-offered/" },
       { label: "Academic Calendar", href: "/academic-calendar/" },
       { label: "Sports Facilities", href: "/sports-facilities/" },
-     // { label: "Auditorium", href: "/auditorium/" },
+      // { label: "Auditorium", href: "/auditorium/" },
       { label: "E-FACILITY", href: "/e-facility/" },
 
       {
@@ -156,11 +156,11 @@ const Footer = () => {
           <div className="kce-ftr__brand-header">
             <div className="kce-ftr__college-logo">
               <div className=" p-1 rounded shadow-sm">
-               <a href="/"><img
+                <a href="/"><img
                   src="/images/kce/logo/KCE-logo-white.png"
                   alt="KCE Logo"
                   className="h-12 w-auto"
-                /></a> 
+                /></a>
               </div>
             </div>
           </div>
@@ -169,7 +169,7 @@ const Footer = () => {
             <div className="kce-ftr__contact-row">
               <MapPin className="kce-ftr__icon" size={20} />
               <p className="kce-ftr__contact-text">
-                Myleripalayam Village, Othakalmandapam Post,
+                Myleripalayam Village, Othakkalmandapam Post,
                 <br />
                 Coimbatore - 641032, Tamilnadu, India
               </p>
@@ -259,8 +259,8 @@ const Footer = () => {
       </div>
 
       <div className="kce-ftr__bottom">
-      <img src="/images/kce/home/karpagam-footer.webp" />
-    </div>
+        <img src="/images/kce/home/karpagam-footer.webp" />
+      </div>
     </footer>
   );
 };

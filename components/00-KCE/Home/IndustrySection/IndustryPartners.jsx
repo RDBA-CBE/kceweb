@@ -22,7 +22,6 @@ const logos = [
   '/images/kce/home/industry-logos/19.svg',
   '/images/kce/home/industry-logos/20.svg',
   '/images/kce/home/industry-logos/21.svg',
-  '/images/kce/home/industry-logos/22.svg',
   '/images/kce/home/industry-logos/23.svg',
   '/images/kce/home/industry-logos/24.svg',
   '/images/kce/home/industry-logos/25.svg',
@@ -39,13 +38,10 @@ const logos = [
   '/images/kce/home/industry-logos/36.svg',
   '/images/kce/home/industry-logos/37.svg',
   '/images/kce/home/industry-logos/38.svg',
-  '/images/kce/home/industry-logos/39.svg',
   '/images/kce/home/industry-logos/40.svg',
-  '/images/kce/home/industry-logos/41.svg',
   '/images/kce/home/industry-logos/42.svg',
   '/images/kce/home/industry-logos/43.svg',
   '/images/kce/home/industry-logos/44.svg',
-  '/images/kce/home/industry-logos/45.svg',
   '/images/kce/home/industry-logos/46.svg',
   '/images/kce/home/industry-logos/47.svg',
   '/images/kce/home/industry-logos/48.svg',
@@ -55,6 +51,10 @@ const logos = [
   '/images/kce/home/industry-logos/52.svg',
   '/images/kce/home/industry-logos/53.svg',
   '/images/kce/home/industry-logos/54.svg',
+  '/images/kce/home/industry-logos/55.svg',
+  '/images/kce/home/industry-logos/56.svg',
+  '/images/kce/home/industry-logos/57.svg',
+  '/images/kce/home/industry-logos/58.svg',
 ];
 
 const rowOne = logos.slice(0, 18);

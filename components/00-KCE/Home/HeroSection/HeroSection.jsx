@@ -46,7 +46,7 @@ export default function HeroSection() {
       <div className="hero-bottom">
         {/* LEFT – Stats */}
         <div className="stats-box">
-          <StatCard value="1544+" label="Placements" />
+          <StatCard value="1000+" label="Placements" />
           <StatCard value="232+" label="Companies" />
           <StatCard value="43" label="LPA - Max Salary" />
           {/* <StatCard value={(

@@ -70,85 +70,85 @@ const Footer = () => {
   };
   return (
     <footer className="kce-ftr">
-    <div className="kce-ftr__container section-wid">
-      {/* Column 1: Quick Links */}
-      <div className="kce-ftr__col">
-        <FooterColumn section={QUICK_LINKS} />
-      </div>
-
-      {/* Column 2: Information About & E-Facility */}
-      <div className="kce-ftr__col">
-        <FooterColumn section={INFO_ABOUT} />
-        <div className="mt-8">
-          <FooterColumn section={E_FACILITY} />
+      <div className="kce-ftr__container section-wid">
+        {/* Column 1: Quick Links */}
+        <div className="kce-ftr__col">
+          <FooterColumn section={QUICK_LINKS} />
         </div>
-      </div>
 
-      {/* Column 3: Information for */}
-      <div className="kce-ftr__col">
-        <FooterColumn section={INFO_FOR} />
-      </div>
+        {/* Column 2: Information About & E-Facility */}
+        <div className="kce-ftr__col">
+          <FooterColumn section={INFO_ABOUT} />
+          <div className="mt-8">
+            <FooterColumn section={E_FACILITY} />
+          </div>
+        </div>
 
-      {/* Column 4: Branding & Contact */}
-      <div className="kce-ftr__col">
-        <div className="kce-ftr__brand-header">
-          <div className="kce-ftr__college-logo">
-            <div className=" p-1 rounded shadow-sm">
-              <img 
-                src="/images/logo/KCE-2025-LOGO-1.webp" 
-                alt="KCE Logo" 
-                className="h-12 w-auto"
-               
-              />
+        {/* Column 3: Information for */}
+        <div className="kce-ftr__col">
+          <FooterColumn section={INFO_FOR} />
+        </div>
+
+        {/* Column 4: Branding & Contact */}
+        <div className="kce-ftr__col">
+          <div className="kce-ftr__brand-header">
+            <div className="kce-ftr__college-logo">
+              <div className=" p-1 rounded shadow-sm">
+                <img
+                  src="/images/logo/KCE-2025-LOGO-1.webp"
+                  alt="KCE Logo"
+                  className="h-12 w-auto"
+
+                />
+              </div>
+
             </div>
-           
-          </div>
-          
-         
-        </div>
 
-        <div className="kce-ftr__contact">
-          <div className="kce-ftr__contact-row">
-            <MapPin className="kce-ftr__icon" size={20} />
-            <p className="kce-ftr__contact-text">
-              Myleripalayam Village, Othakalmandapam Post,<br />
-              Coimbatore - 641032, Tamilnadu, India
-            </p>
-          </div>
-          
-          <div className="kce-ftr__contact-row">
-            <Smartphone className="kce-ftr__icon" size={20} />
-            <p className="kce-ftr__contact-text">+91 82203 33750, +91 82203 33620</p>
+
           </div>
 
-          <div className="kce-ftr__contact-row">
-            <Phone className="kce-ftr__icon" size={20} />
-            <p className="kce-ftr__contact-text">+91 422 2619005, +91 422 2619006</p>
+          <div className="kce-ftr__contact">
+            <div className="kce-ftr__contact-row">
+              <MapPin className="kce-ftr__icon" size={20} />
+              <p className="kce-ftr__contact-text">
+                Myleripalayam Village, Othakkalmandapam Post,<br />
+                Coimbatore - 641032, Tamilnadu, India
+              </p>
+            </div>
+
+            <div className="kce-ftr__contact-row">
+              <Smartphone className="kce-ftr__icon" size={20} />
+              <p className="kce-ftr__contact-text">+91 82203 33750, +91 82203 33620</p>
+            </div>
+
+            <div className="kce-ftr__contact-row">
+              <Phone className="kce-ftr__icon" size={20} />
+              <p className="kce-ftr__contact-text">+91 422 2619005, +91 422 2619006</p>
+            </div>
+
+            <div className="kce-ftr__contact-row">
+              <Mail className="kce-ftr__icon" size={20} />
+              <p className="kce-ftr__contact-text">info@kce.ac.in</p>
+            </div>
           </div>
 
-          <div className="kce-ftr__contact-row">
-            <Mail className="kce-ftr__icon" size={20} />
-            <p className="kce-ftr__contact-text">info@kce.ac.in</p>
+          <div className="kce-ftr__socials">
+            <a href="#" className="kce-ftr__social-icon" aria-label="Facebook"><Facebook size={20} fill="currentColor" /></a>
+            <a href="#" className="kce-ftr__social-icon" aria-label="Instagram"><Instagram size={20} /></a>
+            <a href="#" className="kce-ftr__social-icon" aria-label="X (Twitter)"><Twitter size={20} fill="currentColor" /></a>
+            {/* <a href="#" className="kce-ftr__social-icon" aria-label="WhatsApp"><MessageCircle size={24} /></a> */}
+            <a href="#" className="kce-ftr__social-icon" aria-label="Youtube"><Youtube size={20} fill="currentColor" /></a>
+            {/* <a href="#" className="kce-ftr__social-icon" aria-label="Telegram"><Send size={24} /></a> */}
           </div>
-        </div>
-
-        <div className="kce-ftr__socials">
-          <a href="#" className="kce-ftr__social-icon" aria-label="Facebook"><Facebook size={20} fill="currentColor" /></a>
-          <a href="#" className="kce-ftr__social-icon" aria-label="Instagram"><Instagram size={20} /></a>
-          <a href="#" className="kce-ftr__social-icon" aria-label="X (Twitter)"><Twitter size={20} fill="currentColor" /></a>
-          {/* <a href="#" className="kce-ftr__social-icon" aria-label="WhatsApp"><MessageCircle size={24} /></a> */}
-          <a href="#" className="kce-ftr__social-icon" aria-label="Youtube"><Youtube size={20} fill="currentColor" /></a>
-          {/* <a href="#" className="kce-ftr__social-icon" aria-label="Telegram"><Send size={24} /></a> */}
         </div>
       </div>
-    </div>
 
-    <hr className="kce-ftr__divider-main" />
+      <hr className="kce-ftr__divider-main" />
 
-    <div className="kce-ftr__bottom">
-      <p>Copyright 2026 © Concept by repute</p>
-    </div>
-  </footer>
+      <div className="kce-ftr__bottom">
+        <p>Copyright 2026 © Concept by repute</p>
+      </div>
+    </footer>
   );
 };
 
