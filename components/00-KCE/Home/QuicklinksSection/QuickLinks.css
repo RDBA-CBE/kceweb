@@ -1,58 +1,240 @@
-.quicklinks {
+/* =========================================================
+   QUICK LINKS — FULL-WIDTH INTERACTIVE RIBBON (NO CARDS)
+   Uses template font-family via inherit
+========================================================= */
+
+.quicklinks-section {
+  width: 100%;
+  background: linear-gradient(120deg, #0b2545 0%, #143d6b 55%, #0f3258 100%);
+  border-top: 3px solid #c34f00;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-sizing: border-box;
+  font-family: inherit;
+  overflow: hidden;
+}
+
+.quicklinks-section * {
+  font-family: inherit;
+}
+
+.quicklinks-inner {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* Compact integrated header bar */
+.quicklinks-header {
   display: flex;
-  justify-content: center;   /* 🔑 center items */
   align-items: center;
-  gap: 40px;                 /* 🔑 separation between items */
-  padding: 30px 20px;
-  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  padding: 22px 24px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* Individual item */
+.quicklinks-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #ffb169;
+  background: rgba(255, 177, 105, 0.14);
+  border: 1px solid rgba(255, 177, 105, 0.3);
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.quicklinks-header h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 700;
+  letter-spacing: -0.2px;
+}
+
+/* Full-width seamless row (no card boxes) */
+.quicklinks {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  width: 100%;
+}
+
+/* Individual link tile inside ribbon */
 .quicklink {
-  text-align: center;
-  min-width: 15%;
-  padding: 20px 0px;
   position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  padding: 32px 20px 28px;
+  background: transparent;
+  border: none;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0;
+  box-shadow: none;
+  text-decoration: none;
+  overflow: hidden;
+  cursor: pointer;
+  transition: background-color 0.28s ease;
 }
 
-/* Vertical separator */
-.quicklink:not(:last-child)::after {
+.quicklink:last-child {
+  border-right: none;
+}
+
+/* Animated accent line along bottom edge */
+.quicklink::after {
   content: "";
   position: absolute;
-  right: -20px;
-  top: 10%;
-  height: 100%;
-  width: 2px;
-  background: #a0a1a4;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--ql-accent, #ff8c3a);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Icon */
-.icon {
-  margin-bottom: 10px;
+.quicklink:hover,
+.quicklink:focus-visible {
+  background: rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+  outline: none;
 }
 
-.quick-link-icon {
-  width: auto;
-  height: auto;
-  object-fit: contain;
+.quicklink:hover::after,
+.quicklink:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Corner arrow */
+.quicklink-arrow {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  color: #ffb169;
+  opacity: 0;
+  transform: translate(-6px, 6px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.quicklink:hover .quicklink-arrow,
+.quicklink:focus-visible .quicklink-arrow {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* Minimal glowing icon (no heavy box) */
+.quicklink-icon-wrap {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffd3a6;
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.28s ease,
+    color 0.28s ease;
+}
+
+.quicklink:hover .quicklink-icon-wrap,
+.quicklink:focus-visible .quicklink-icon-wrap {
+  background: #ff7a29;
+  color: #ffffff;
+  transform: translateY(-4px) scale(1.08);
 }
 
 /* Text */
-.quicklink p {
-  line-height: 1.4;
+.quicklink-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
-/* MOBILE */
-@media (max-width: 768px) {
+.quicklink-text p {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(15px, 1.15vw, 18px);
+  font-weight: 700;
+  line-height: 1.3;
+  transition: color 0.25s ease;
+}
+
+.quicklink:hover .quicklink-text p {
+  color: #ffd3a6;
+}
+
+.quicklink-text span {
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* Hide extra pill CTA to keep the ribbon ultra clean */
+.quicklink-cta {
+  display: none;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
   .quicklinks {
-    gap: 24px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .quicklink {
-    padding: 0 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .quicklinks-header {
+    padding: 18px 16px 14px;
+    gap: 10px;
   }
 
-  .quicklink:not(:last-child)::after {
-    display: none; /* no separators on mobile */
+  .quicklinks {
+    grid-template-columns: 1fr;
+  }
+
+  .quicklink {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 18px 20px;
+    gap: 16px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .quicklink:last-child {
+    border-bottom: none;
+  }
+
+  .quicklink-arrow {
+    position: static;
+    margin-left: auto;
+    opacity: 0.85;
+    transform: none;
+  }
+
+  .quicklink-icon-wrap {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+  }
+
+  .quicklink-text p {
+    font-size: 15px;
   }
 }

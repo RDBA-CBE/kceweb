@@ -1,647 +1,429 @@
-/* SECTION */
+/* =========================================================
+   PLACEMENT & TRAINING — MODERN ANIMATED SECTION
+========================================================= */
+
 .placement {
-  background: url("/images/kce/home/placement-training.webp")
-    center / cover no-repeat;
-  width: 100%;
   position: relative;
-}
-
-/* OVERLAY */
-.placementOverlay {
-  background: rgba(0, 23, 41, 0.87);
-  min-height: 380px;
-  padding: 70px 0;
-}
-
-/* CONTAINER */
-.container {
-  max-width: 75%;
-  margin: 0 auto;
   width: 100%;
+  background: url("/images/kce/home/placement-training.webp") center / cover no-repeat;
+  overflow: hidden;
 }
 
-/* CONTENT WRAPPER */
-.placementContent {
-  display: flex;
-  align-items: center;
-  gap: 60px;
+.placementOverlay {
+  position: relative;
+  width: 100%;
+  padding: 80px 0;
+  background: linear-gradient(
+    125deg,
+    rgba(2, 18, 36, 0.94) 0%,
+    rgba(8, 35, 66, 0.88) 55%,
+    rgba(195, 79, 0, 0.38) 100%
+  );
+  overflow: hidden;
 }
 
-/* LEFT */
-.placementLeft {
-  flex: 0 0 40%;
-  max-width: 520px;
-  color: #fff;
+/* Ambient floating glow orbs */
+.placementOrb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  pointer-events: none;
+  opacity: 0.45;
+  animation: placementFloat 9s ease-in-out infinite alternate;
 }
 
-.placementLeft h2 {
-  font-weight: 600;
-  margin-bottom: 12px;
+.placementOrb--one {
+  width: 340px;
+  height: 340px;
+  top: -120px;
+  left: -80px;
+  background: rgba(30, 90, 168, 0.55);
 }
 
-.placementLeft p {
-  line-height: 1.6;
-  opacity: 0.9;
+.placementOrb--two {
+  width: 320px;
+  height: 320px;
+  bottom: -140px;
+  right: -60px;
+  background: rgba(249, 115, 22, 0.5);
+  animation-delay: -4s;
 }
 
-.placementBtn {
-  margin-top: 20px;
-  background: #f5821f;
-  border: none;
-  color: #fff;
-  padding: 10px 24px;
-  border-radius: 6px;
-  cursor: pointer;
+@keyframes placementFloat {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(28px, -22px) scale(1.08);
+  }
 }
 
-/* RIGHT STATS */
-.placementStats {
-  flex: 1;
+/* Container */
+.placementContainer {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 0 24px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  color: #fff;
+  gap: 56px;
+  box-sizing: border-box;
 }
 
-.stat {
-  min-width: 160px;
-  text-align: center;
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.placementLeft {
+  flex: 1 1 44%;
+  max-width: 520px;
+  color: #ffffff;
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.stat h3 {
-  font-size: 52px;
+.placement--visible .placementLeft {
+  opacity: 1;
+  transform: translateY(0);
 }
 
-.stat span {
-  font-size: 22px;
-  opacity: 0.85;
+.placementBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  margin-bottom: 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #ffd3a6;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
-/* DIVIDER */
-.divider {
-  width: 1px;
-  height: 80px;
-  background: rgba(255, 255, 255, 0.55);
+.placementBadgeDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff7a29;
+  box-shadow: 0 0 0 0 rgba(255, 122, 41, 0.7);
+  animation: placementPulse 2s ease-out infinite;
 }
 
-/* =====================
-   TABLET / SMALL DESKTOP
-===================== */
-@media (max-width: 1200px) {
-  .container {
-    max-width: 90%;
+@keyframes placementPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 122, 41, 0.7);
   }
-
-  .placementLeft {
-    flex: 0 0 45%;
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 122, 41, 0);
   }
-
-  .placementContent {
-    gap: 50px;
-  }
-
-  .stat h3 {
-    font-size: 44px;
-  }
-
-  .stat span {
-    font-size: 18px;
-  }
-}
-
-/* =====================
-   TABLET
-===================== */
-@media (max-width: 1024px) {
-  .container {
-    max-width: 92%;
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 122, 41, 0);
   }
 }
 
-/* =====================
-   MOBILE
-===================== */
-@media (max-width: 768px) {
-  .placementOverlay {
-    padding: 50px 0;
-  }
+.placementLeft h2 {
+  margin: 0 0 16px;
+  color: #ffffff;
+  font-size: clamp(30px, 3.4vw, 44px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+}
 
-  .placementContent {
+.placementLeft p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =========================================================
+   RIGHT STATS CARDS
+========================================================= */
+
+.placementStats {
+  flex: 1 1 52%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.placementCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 210px;
+  padding: 24px 20px 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.13) 0%,
+    rgba(6, 27, 58, 0.62) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.24);
+  overflow: hidden;
+
+  /* Stagger entrance */
+  opacity: 0;
+  transform: translateY(36px) scale(0.96);
+  transition:
+    opacity 0.65s ease var(--delay, 0ms),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 0ms),
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.placement--visible .placementCard {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Hover shimmer sweep */
+.placementCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 80%;
+  height: 100%;
+  background: linear-gradient(
+    105deg,
+    transparent,
+    rgba(255, 255, 255, 0.14),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.65s ease;
+  pointer-events: none;
+}
+
+.placementCard:hover::before {
+  left: 140%;
+}
+
+.placementCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 168, 92, 0.55);
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.34);
+}
+
+/* Featured 43 LPA card */
+.placementCard--featured {
+  background: linear-gradient(
+    150deg,
+    rgba(234, 88, 12, 0.92) 0%,
+    rgba(154, 52, 18, 0.88) 100%
+  );
+  border-color: rgba(255, 214, 170, 0.4);
+}
+
+.placementCard--featured:hover {
+  border-color: rgba(255, 237, 213, 0.8);
+  box-shadow: 0 22px 48px rgba(234, 88, 12, 0.35);
+}
+
+/* Icon circle */
+.placementCardIcon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #ffb169;
+  margin-bottom: 18px;
+  transition: transform 0.3s ease;
+}
+
+.placementCard--featured .placementCardIcon {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.placementCardIcon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.placementCard:hover .placementCardIcon {
+  transform: scale(1.1) rotate(-4deg);
+}
+
+/* Body */
+.placementCardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.placementCardBody h3 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(32px, 3vw, 44px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -1px;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.placementSuffix {
+  color: #ff9a4d;
+  font-size: 0.72em;
+  font-weight: 800;
+}
+
+.placementCard--featured .placementSuffix {
+  color: #ffe4c4;
+}
+
+.placementCardLabel {
+  margin-top: 6px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  line-height: 1.3;
+}
+
+.placementCardSub {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  line-height: 1.25;
+}
+
+/* Animated progress bar */
+.placementCardBar {
+  width: 100%;
+  height: 4px;
+  margin-top: 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  overflow: hidden;
+}
+
+.placementCardBar span {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #f97316, #ffd089);
+  transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--delay, 0ms) + 250ms);
+}
+
+.placementCard--featured .placementCardBar span {
+  background: linear-gradient(90deg, #fff7ed, #fde68a);
+}
+
+.placement--visible .placementCardBar span {
+  width: var(--progress, 80%);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1080px) {
+  .placementContainer {
     flex-direction: column;
     text-align: center;
     gap: 40px;
   }
 
   .placementLeft {
-    max-width: 100%;
-    flex: 1;
-  }
-
-  .placementStats {
+    max-width: 680px;
+    display: flex;
     flex-direction: column;
-    gap: 24px;
+    align-items: center;
   }
-
-  .divider {
-    display: none;
-  }
-
-  .stat h3 {
-    font-size: 36px;
-  }
-
-  .stat span {
-    font-size: 16px;
-  }
-}
-
-
-/* =========================================================
-   PLACEMENT STATS - MODERN RESPONSIVE STYLE
-   Only affects RIGHT SIDE
-========================================================= */
-
-.placementStats {
-  position: relative;
-
-  width: min(520px, 46%);
-
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-
-  gap: 12px;
-
-  padding: 14px;
-
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 22px;
-
-  background:
-    linear-gradient(
-      135deg,
-      rgba(255, 255, 255, 0.14),
-      rgba(255, 255, 255, 0.06)
-    );
-
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-
-  box-shadow:
-    0 20px 45px rgba(0, 0, 0, 0.16);
-
-  overflow: hidden;
-}
-
-
-/* subtle orange glow */
-.placementStats::before {
-  content: "";
-
-  position: absolute;
-
-  width: 180px;
-  height: 180px;
-
-  right: -80px;
-  top: -100px;
-
-  border-radius: 50%;
-
-  background:
-    rgba(245, 101, 0, 0.25);
-
-  filter: blur(30px);
-
-  pointer-events: none;
-}
-
-
-/* =========================================================
-   INDIVIDUAL STAT CARD
-========================================================= */
-
-.placementStats .stat {
-  position: relative;
-
-  min-width: 0;
-  min-height: 145px;
-
-  display: flex;
-  flex-direction: column;
-
-  align-items: flex-start;
-  justify-content: center;
-
-  padding: 20px 16px;
-
-  overflow: hidden;
-
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 16px;
-
-  background:
-    rgba(6, 31, 58, 0.58);
-
-  transition:
-    transform 0.3s ease,
-    background 0.3s ease,
-    border-color 0.3s ease,
-    box-shadow 0.3s ease;
-}
-
-
-.placementStats .stat:hover {
-  transform: translateY(-6px);
-
-  border-color:
-    rgba(249, 115, 22, 0.45);
-
-  background:
-    rgba(6, 31, 58, 0.78);
-
-  box-shadow:
-    0 14px 28px
-    rgba(0, 0, 0, 0.15);
-}
-
-
-/* orange top accent */
-.placementStats .stat::before {
-  content: "";
-
-  position: absolute;
-
-  top: 0;
-  left: 0;
-
-  width: 100%;
-  height: 3px;
-
-  background:
-    linear-gradient(
-      90deg,
-      #f97316,
-      #ffb169
-    );
-
-  transform: scaleX(0);
-
-  transform-origin: left;
-
-  transition:
-    transform 0.3s ease;
-}
-
-
-.placementStats .stat:hover::before {
-  transform: scaleX(1);
-}
-
-
-/* faint sequence number */
-.placementStats .stat::after {
-  position: absolute;
-
-  right: 10px;
-  bottom: -12px;
-
-  color:
-    rgba(255, 255, 255, 0.045);
-
-  font-size: 68px;
-  font-weight: 800;
-  line-height: 1;
-}
-
-
-.placementStats .stat:nth-of-type(1)::after {
-  content: "01";
-}
-
-
-.placementStats .stat:nth-of-type(3)::after {
-  content: "02";
-}
-
-
-.placementStats .stat:nth-of-type(5)::after {
-  content: "03";
-}
-
-
-/* =========================================================
-   NUMBER
-========================================================= */
-
-.placementStats .stat h3 {
-  position: relative;
-
-  z-index: 2;
-
-  margin: 0 0 9px;
-
-  color: #ffffff;
-
-  font-family: inherit;
-
-  font-size: clamp(32px, 3.2vw, 46px);
-  font-weight: 800;
-
-  line-height: 1;
-
-  letter-spacing: -1px;
-}
-
-
-/* orange + sign / visual accent */
-.placementStats .stat h3 {
-  text-shadow:
-    0 5px 18px
-    rgba(0, 0, 0, 0.15);
-}
-
-
-/* =========================================================
-   LABEL
-========================================================= */
-
-.placementStats .stat span {
-  position: relative;
-
-  z-index: 2;
-
-  color:
-    rgba(255, 255, 255, 0.86);
-
-  font-family: inherit;
-
-  font-size: 14px;
-  font-weight: 600;
-
-  line-height: 1.35;
-
-  text-transform: uppercase;
-
-  letter-spacing: 0.5px;
-}
-
-
-/* =========================================================
-   EXISTING DIVIDERS
-   No longer needed in card design
-========================================================= */
-
-.placementStats .divider {
-  display: none;
-}
-
-
-/* =========================================================
-   SPECIAL ACCENT FOR MAX SALARY
-========================================================= */
-
-.placementStats .stat:last-child {
-  background:
-    linear-gradient(
-      145deg,
-      rgba(204, 78, 0, 0.78),
-      rgba(148, 51, 0, 0.68)
-    );
-
-  border-color:
-    rgba(255, 177, 105, 0.3);
-}
-
-
-.placementStats .stat:last-child h3 {
-  color: #ffffff;
-}
-
-
-.placementStats .stat:last-child span {
-  color: #fff5ed;
-}
-
-
-/* =========================================================
-   LAPTOP
-========================================================= */
-
-@media (max-width: 1199px) {
-
-  .placementStats {
-    width: 48%;
-
-    gap: 9px;
-
-    padding: 11px;
-  }
-
-
-  .placementStats .stat {
-    min-height: 130px;
-
-    padding: 17px 13px;
-  }
-
-
-  .placementStats .stat h3 {
-    font-size: 34px;
-  }
-
-
-  .placementStats .stat span {
-    font-size: 12px;
-  }
-
-}
-
-
-/* =========================================================
-   TABLET
-   Keep left content untouched.
-   Stats become full row below/right depending on parent.
-========================================================= */
-
-@media (max-width: 991px) {
 
   .placementStats {
     width: 100%;
-    max-width: 100%;
-
-    grid-template-columns:
-      repeat(3, minmax(0, 1fr));
-
-    margin-top: 25px;
+    max-width: 760px;
   }
 
-
-  .placementStats .stat {
-    min-height: 115px;
-
+  .placementCard {
     align-items: center;
-
     text-align: center;
   }
-
-
-  .placementStats .stat h3 {
-    font-size: 32px;
-  }
-
-
-  .placementStats .stat span {
-    font-size: 12px;
-  }
-
 }
-
-
-/* =========================================================
-   MOBILE
-========================================================= */
 
 @media (max-width: 767px) {
-
-  .placementStats {
-    width: 100%;
-
-    grid-template-columns:
-      repeat(3, minmax(0, 1fr));
-
-    gap: 7px;
-
-    margin-top: 22px;
-
-    padding: 8px;
-
-    border-radius: 16px;
+  .placementOverlay {
+    padding: 56px 0;
   }
 
-
-  .placementStats .stat {
-    min-height: 100px;
-
-    padding: 13px 7px;
-
-    border-radius: 12px;
-
-    align-items: center;
-
-    text-align: center;
+  .placementContainer {
+    padding: 0 16px;
+    gap: 32px;
   }
 
-
-  .placementStats .stat h3 {
-    margin-bottom: 7px;
-
-    font-size: 27px;
+  .placementLeft p {
+    font-size: 14px;
+    line-height: 1.6;
   }
-
-
-  .placementStats .stat span {
-    font-size: 10px;
-
-    line-height: 1.3;
-
-    letter-spacing: 0.2px;
-  }
-
-
-  .placementStats .stat::after {
-    font-size: 45px;
-  }
-
-}
-
-
-/* =========================================================
-   SMALL MOBILE
-========================================================= */
-
-@media (max-width: 480px) {
-
-  .placementStats {
-    grid-template-columns:
-      repeat(3, minmax(0, 1fr));
-
-    gap: 5px;
-
-    padding: 6px;
-  }
-
-
-  .placementStats .stat {
-    min-height: 92px;
-
-    padding: 11px 5px;
-  }
-
-
-  .placementStats .stat h3 {
-    font-size: 23px;
-  }
-
-
-  .placementStats .stat span {
-    font-size: 9px;
-  }
-
-}
-
-
-/* =========================================================
-   VERY SMALL MOBILE
-   Switch to vertical cards only when really necessary
-========================================================= */
-
-@media (max-width: 360px) {
 
   .placementStats {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
 
-
-  .placementStats .stat {
-    min-height: 85px;
-
+  .placementCard {
+    min-height: 0;
     flex-direction: row;
-
     align-items: center;
-    justify-content: space-between;
-
-    padding: 14px 18px;
-
     text-align: left;
+    padding: 18px 20px;
+    gap: 16px;
   }
 
-
-  .placementStats .stat h3 {
-    margin: 0;
-
-    font-size: 28px;
+  .placementCardIcon {
+    margin-bottom: 0;
+    flex: 0 0 46px;
   }
 
-
-  .placementStats .stat span {
-    max-width: 120px;
-
-    text-align: right;
-
-    font-size: 11px;
+  .placementCardBody {
+    flex: 1 1 auto;
   }
 
+  .placementCardBar {
+    display: none;
+  }
 }
 
-
-/* =========================================================
-   TOUCH DEVICE
-========================================================= */
-
-@media (hover: none) {
-
-  .placementStats .stat:hover {
-    transform: none;
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .placementOrb,
+  .placementBadgeDot {
+    animation: none !important;
   }
 
+  .placementLeft,
+  .placementCard,
+  .placementCardBar span {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .placementCardBar span {
+    width: var(--progress, 80%) !important;
+  }
 }

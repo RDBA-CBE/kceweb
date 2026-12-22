@@ -3,13 +3,12 @@
     "bannerImg": "/images/kce/banner_computer_technology.jpg",
     "title": "Placement",
     "breadcrumb": [
-    {
+      {
         "label": "Home",
         "href": "/"
       },
       {
         "label": "Placement Overview"
-        
       }
     ]
   },
@@ -19,7 +18,7 @@
       "data": {
         "imagePosition": "right",
         "sectionbg": "section-bg1",
-        "image": "/images/kce/placement/overview.webp",
+        "image": "/images/kce/placement/placement.webp",
         "content": [
           {
             "type": "title",
@@ -36,15 +35,15 @@
       }
     },
     {
-      "type":"full-width-image",
-      "data":{
-        "sectionbg":"py-2",
-        "src":"/images/kce/placement/training/place-1.png",
-        "alt":"placement-kce-Image-",
-        "height":"auto"
+      "type": "full-width-image",
+      "data": {
+        "sectionbg": "py-2",
+        "src": "/images/kce/home/placement.webp",
+        "alt": "placement-kce-Image-",
+        "height": "auto"
       }
     },
-{
+    {
       "type": "table",
       "data": {
         "secTitle": "Placements Statistics",
@@ -56,32 +55,66 @@
             "content": [
               {
                 "head": [
-                  { "id": "col1", "label": "YEAR OF PASSING" },
-                  { "id": "col2", "label": "HIGHEST SALARY" },
-                  { "id": "col3", "label": "OFFER ABOVE 4.5 LPA" },
-                  { "id": "col4", "label": "COMPANIES VISITED" }
+                  {
+                    "id": "col1",
+                    "label": "YEAR OF PASSING"
+                  },
+                  {
+                    "id": "col2",
+                    "label": "HIGHEST SALARY"
+                  },
+                  {
+                    "id": "col3",
+                    "label": "OFFER ABOVE 4.5 LPA"
+                  },
+                  {
+                    "id": "col4",
+                    "label": "COMPANIES VISITED"
+                  }
                 ],
                 "data": [
                   {
-                    "col1": { "text": "2026 *" },
-                    "col2": { "text": "43" },
-                    "col3": { "text": "912" },
-                    "col4": { "text": "232" }
+                    "col1": {
+                      "text": "2026 *"
+                    },
+                    "col2": {
+                      "text": "43"
+                    },
+                    "col3": {
+                      "text": "912"
+                    },
+                    "col4": {
+                      "text": "232"
+                    }
                   },
                   {
-                    "col1": { "text": "2025" },
-                    "col2": {"text": "46" },
-                    "col3": { "text": "875" },
-                    "col4": { "text": "224" }
+                    "col1": {
+                      "text": "2025"
+                    },
+                    "col2": {
+                      "text": "46"
+                    },
+                    "col3": {
+                      "text": "875"
+                    },
+                    "col4": {
+                      "text": "224"
+                    }
                   },
                   {
-                    "col1": { "text": "2024" },
-                    "col2": { "text": "43" },
-                    "col3": { "text": "716" },
-                    "col4": { "text": "210" }
+                    "col1": {
+                      "text": "2024"
+                    },
+                    "col2": {
+                      "text": "43"
+                    },
+                    "col3": {
+                      "text": "716"
+                    },
+                    "col4": {
+                      "text": "210"
+                    }
                   }
-                  
-                  
                 ]
               }
             ]
@@ -89,16 +122,14 @@
         ]
       }
     },
-     
     {
-      "type":"full-width-image",
-      "data":{
-        "sectionbg":"pt-0 pb-5",
-        "src":"/images/kce/placement/training/PROMINENT RECRUITERS.webp",
-        "alt":"placement-kce-Image-",
-        "height":"auto"
+      "type": "full-width-image",
+      "data": {
+        "sectionbg": "pt-0 pb-5",
+        "src": "/images/kce/placement/training/PROMINENT RECRUITERS.webp",
+        "alt": "placement-kce-Image-",
+        "height": "auto"
       }
-    
     }
   ]
 }

@@ -39,11 +39,26 @@
 /* TEXT */
 .card h5 {
   margin-top: 18px;
-  color: #c34f00; margin-bottom: 0px; 
+  color: #c34f00;
+  margin-bottom: 4px;
 }
 
 .card p {
   color: #9a9a9a;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.role {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.company {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a365d;
+  margin-top: 2px;
 }
 /* ACTIVE (CENTER) SLIDE — CSS MODULE SAFE */
 :global(.swiper-slide-active) .card img,

@@ -57,16 +57,37 @@ const logos = [
   '/images/kce/home/industry-logos/54.svg',
 ];
 
+const rowOne = logos.slice(0, 18);
+const rowTwo = logos.slice(18, 36);
+const rowThree = logos.slice(36, 54);
+
+function LogoRow({ items, direction = 'left', duration = '40s' }) {
+  return (
+    <div className={`logoMarquee logoMarquee--${direction}`} style={{ '--duration': duration }}>
+      <div className='logoTrack'>
+        {items.map((logo, i) => (
+          <div className='logoCard' key={`a-${i}`}>
+            <img src={logo} alt='company partner' loading='lazy' />
+          </div>
+        ))}
+        {items.map((logo, i) => (
+          <div className='logoCard' key={`b-${i}`} aria-hidden='true'>
+            <img src={logo} alt='' loading='lazy' />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function IndustryPartners() {
   return (
     <section className='industry'>
-      <h2>INDUSTRY & KCE</h2>
-      <div className='logoGrid'>
-        {logos.map((logo, i) => (
-          <div className='logoCard' key={i}>
-            <img src={logo} alt='company' />
-          </div>
-        ))}
+      <h2>INDUSTRY &amp; KCE</h2>
+      <div className='logoMarqueeWrapper'>
+        <LogoRow items={rowOne} direction='left' duration='42s' />
+        <LogoRow items={rowTwo} direction='right' duration='46s' />
+        <LogoRow items={rowThree} direction='left' duration='40s' />
       </div>
     </section>
   );

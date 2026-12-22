@@ -1,25 +1,164 @@
 .industry {
   background: #f6f6f6;
-  padding: 60px 20px;
+  padding: 64px 0;
   text-align: center;
+  overflow: hidden;
 }
-.industry h2{color:#1a365d;}
 
-.logoGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 5px;
-  max-width: 1400px;
-  margin: auto;
+.industry h2 {
+  color: #1a365d;
+  margin-bottom: 36px;
+  padding: 0 20px;
+}
+
+.logoMarqueeWrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Soft fade edges on left & right */
+.logoMarqueeWrapper::before,
+.logoMarqueeWrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 110px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.logoMarqueeWrapper::before {
+  left: 0;
+  background: linear-gradient(to right, #f6f6f6 0%, rgba(246, 246, 246, 0) 100%);
+}
+
+.logoMarqueeWrapper::after {
+  right: 0;
+  background: linear-gradient(to left, #f6f6f6 0%, rgba(246, 246, 246, 0) 100%);
+}
+
+.logoMarquee {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+}
+
+.logoTrack {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: max-content;
+  will-change: transform;
+  animation: scrollLeft var(--duration, 42s) linear infinite;
+}
+
+.logoMarquee--right .logoTrack {
+  animation-name: scrollRight;
+}
+
+/* Pause smoothly on hover */
+.logoMarquee:hover .logoTrack {
+  animation-play-state: paused;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scrollRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
 }
 
 .logoCard {
-  background: #fff;
-  border-radius: 12px;
-  /* padding: 10px 10px;  */
+  flex: 0 0 auto;
+  width: 168px;
+  height: 92px;
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid rgba(26, 54, 93, 0.06);
+  box-shadow: 0 4px 14px rgba(26, 54, 93, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  box-sizing: border-box;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.logoCard:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 10px 24px rgba(26, 54, 93, 0.12);
 }
 
 .logoCard img {
-  width: 100%; height: auto;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
+  display: block;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .logoMarqueeWrapper::before,
+  .logoMarqueeWrapper::after {
+    width: 60px;
+  }
+
+  .logoCard {
+    width: 144px;
+    height: 80px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .industry {
+    padding: 48px 0;
+  }
+
+  .industry h2 {
+    margin-bottom: 24px;
+  }
+
+  .logoMarqueeWrapper {
+    gap: 12px;
+  }
+
+  .logoMarqueeWrapper::before,
+  .logoMarqueeWrapper::after {
+    width: 36px;
+  }
+
+  .logoTrack {
+    gap: 10px;
+  }
+
+  .logoCard {
+    width: 122px;
+    height: 68px;
+    padding: 8px 10px;
+    border-radius: 10px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .logoTrack {
+    animation: none !important;
+  }
 }

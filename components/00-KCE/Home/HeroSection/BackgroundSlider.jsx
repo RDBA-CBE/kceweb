@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useCallback } from "react";
 import "./BackgroundSlider.css";
 
 export default function BackgroundSlider({
@@ -8,18 +8,30 @@ export default function BackgroundSlider({
   interval = 5000,
 }) {
   const [current, setCurrent] = useState(0);
+  const total = images.length;
+
+  const goTo = useCallback(
+    (index) => {
+      if (total <= 1) return;
+      setCurrent(((index % total) + total) % total);
+    },
+    [total]
+  );
+
+  const handlePrev = () => goTo(current - 1);
+  const handleNext = () => goTo(current + 1);
 
   useEffect(() => {
-    if (!images || images.length <= 1) return;
+    if (!images || total <= 1) return;
 
     const timer = setInterval(() => {
-      setCurrent((prev) => (prev + 1) % images.length);
+      setCurrent((prev) => (prev + 1) % total);
     }, interval);
 
     return () => clearInterval(timer);
-  }, [images, interval]);
+  }, [images, total, interval, current]);
 
-  if (!images || images.length === 0) {
+  if (!images || total === 0) {
     return null;
   }
 
@@ -49,13 +61,61 @@ export default function BackgroundSlider({
             className={`background-slide ${index === current ? "active" : ""}`}
           >
             {link ? (
-              <a href={link} target="_blank" rel="noopener noreferrer" style={{ display: "contents" }}>
+              <a
+                href={link}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ display: "contents" }}
+              >
                 {slideContent}
               </a>
-            ) : slideContent}
+            ) : (
+              slideContent
+            )}
           </div>
         );
       })}
+
+      {/* Modern Bottom Slider Navigation */}
+      {total > 1 && (
+        <div className="hero-slider-nav" aria-label="Banner navigation">
+          <button
+            type="button"
+            className="hero-nav-arrow"
+            onClick={handlePrev}
+            aria-label="Previous slide"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+
+          <div className="hero-nav-dots" role="tablist" aria-label="Choose slide">
+            {images.map((_, index) => (
+              <button
+                key={index}
+                type="button"
+                role="tab"
+                aria-selected={index === current}
+                aria-label={`Go to slide ${index + 1}`}
+                className={`hero-nav-dot ${index === current ? "active" : ""}`}
+                onClick={() => goTo(index)}
+              />
+            ))}
+          </div>
+
+          <button
+            type="button"
+            className="hero-nav-arrow"
+            onClick={handleNext}
+            aria-label="Next slide"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+      )}
     </div>
   );
 }

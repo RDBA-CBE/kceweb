@@ -27,7 +27,11 @@ export default function HeroSection() {
         images={[
 
 
-          "/images/kce/home/banner/h-banner-1.jpeg",
+          "/images/kce/home/banner/home-bs-1.webp",
+          "/images/kce/home/banner/home-bs-2.webp",
+          "/images/kce/home/banner/home-bs-3.webp",
+          "/images/kce/home/banner/home-bs-4.webp",
+          "/images/kce/home/banner/home-bs-5.webp",
           // "/images/kce/home/banner/b1.jpg",
           // "/images/kce/home/banner/banner-img2.webp",
           // "/images/kce/home/banner/banner-img3.webp",
