@@ -142,7 +142,7 @@
     {
       "menuTitle": "NBA",
       "menuType": "nba",
-      "link": "/#",
+      "link": "#",
       "hasMegamenu": true,
       "hasMenuChild": true,
       "hasPositionStatic": true,

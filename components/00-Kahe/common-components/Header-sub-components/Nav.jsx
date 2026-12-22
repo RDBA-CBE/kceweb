@@ -23,7 +23,10 @@ const Nav = () => {
   const normalize = (href) => href?.split("?")[0].split("#")[0].replace(/\/+$/, "") || "";
 
   const isActive = (href) => {
-    if (!href || href === "#") return false;
+    if (!href || href === "#" || href.startsWith("#") || href.startsWith("/#")) {
+      return false;
+    }
+    if (/^(https?:)?\/\//.test(href)) return false;
     return normalize(pathname) === normalize(href);
   };
 
