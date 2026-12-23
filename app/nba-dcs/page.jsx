@@ -1,5 +1,5 @@
 import InnerBanner from "@/components/00-KCE/common/InnerBanner";
-import LinkCard from "@/components/00-KCE/DepartmentCompoennts/LinkCard";
+import PdfLinkCard from "@/components/00-KCE/DepartmentCompoennts/PdfLinkCard";
 import data from "@/JSON/nba_dcs.json";
 import React from "react";
 
@@ -14,7 +14,7 @@ const page = () => {
     <>
       <InnerBanner data={data?.banner} />
       {data?.sections?.map((section, index) => (
-        <LinkCard key={index} data={section.data} />
+        <PdfLinkCard key={index} data={section.data} />
       ))}
     </>
   );

@@ -28,6 +28,7 @@ import SplitColContent from "../DepartmentCompoennts/SplitColContent";
 import TimeLine from "../DepartmentCompoennts/TimeLine";
 import RectangleList from "../DepartmentCompoennts/RectangleList";
 import LinkCard from "../DepartmentCompoennts/LinkCard";
+import PdfLinkCard from "../DepartmentCompoennts/PdfLinkCard";
 import IconCard1 from "../DepartmentCompoennts/IconCard1";
 import FullWidthImage from "../DepartmentCompoennts/FullWidthImage";
 import ContactCard from "../DepartmentCompoennts/ContactCard";
@@ -196,6 +197,9 @@ const RenderSection = ({ section, index, renderSection }) => {
 
     case "link-card":
       return <LinkCard key={index} data={section.data} />;
+
+    case "pdf-link-card":
+      return <PdfLinkCard key={index} data={section.data} />;
 
     case "icon-card1":
       return <IconCard1 key={index} data={section.data} />;
