@@ -1,0 +1,40 @@
+{
+  "banner": {
+    "bannerImg": "/images/kce/banner_computer_technology.jpg",
+    "title": "NBA DCS",
+    "breadcrumb": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "NBA DCS"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "link-card",
+      "data": {
+        "sectionbg": "section-bg1",
+        "title": "NBA DCS",
+        "content": [
+          {
+            "id": 1,
+            "title": "Department of Artificial Intelligence and Data Science",
+            "url": "https://learn.kce.ac.in/wp-content/uploads/2026/12/e-NBA-AIDS.pdf",
+            "urlText": "View",
+            "target": "_blank"
+          },
+          {
+            "id": 2,
+            "title": "Department of Computer Science and Engineering(Cyber Security)",
+            "url": "https://learn.kce.ac.in/wp-content/uploads/2026/12/e-NBA-Cyber.pdf",
+            "urlText": "View",
+            "target": "_blank"
+          }
+        ]
+      }
+    }
+  ]
+}
