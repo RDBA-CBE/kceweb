@@ -27,7 +27,7 @@ const Footer = () => {
       },
       {
         label: "Anna University Provisional Affiliation",
-        href: "https://learn.kce.ac.in/uploads/2026/01/Anna-University-Affiliation-Copy-2025-26.pdf",
+        href: "https://learn.kce.ac.in/wp-content/uploads/2026/12/Anna-University-Affiliation-Copy-2026-27.pdf",
         target: "_blank",
       },
       {

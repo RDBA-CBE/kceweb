@@ -524,13 +524,61 @@ const featuredStories = [
 
 {
     month: 'DEC',
-    day: '10',
-    title:
-        'TAKSHAK 26: National Level Management Fest at Karpagam College of Engineering',
-    url:
-        'https://learn.kce.ac.in/takshak-26-national-level-management-fest-at-karpagam-college-of-engineering/',
-    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/takshak-1024x724.jpg', // Add featured image URL
+    day: '23',
+    title: 'ROBODRONES 2026: Robotics and Drone Technology Hackathon',
+    url: 'https://learn.kce.ac.in/robodrones-hackathon-2026/',
+    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/robo-724x1024.webp',
 },
+{
+    month: 'DEC',
+    day: '19',
+    title: 'Sangamam 2026 - Grand Alumni Meet at Karpagam College of Engineering',
+    url: 'https://learn.kce.ac.in/sangamam-2026-grand-alumni-meet-at-karpagam-college-of-engineering/',
+    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/11/al2-818x1024.webp', // Featured image URL required
+},
+{
+    month: 'DEC',
+    day: '14',
+    title: 'Workshop on Thermal Science Principles in Renewable Energy Systems and Sustainable Energy Technologies',
+    url: 'https://learn.kce.ac.in/thermal-science-renewable-energy-workshop/',
+    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/mech-workshop-819x1024.jpg',
+},
+{
+    month: 'DEC',
+    day: '12',
+    title: 'One Day Faculty Development Programme on AI Tools for Academics and Research',
+    url: 'https://learn.kce.ac.in/ai-tools-for-academics-and-research/',
+    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/AI-tools-1024x768.webp',
+},
+{
+    month: 'DEC',
+    day: '11',
+    title: 'Workshop on Demystifying the Java Collections',
+    url: 'https://learn.kce.ac.in/workshop-on-demystifying-the-java-collections/',
+    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/workshop-java-819x1024.jpg',
+},
+{
+    month: 'DEC',
+    day: '11',
+    title: 'MoU Signing with MECHPRO Technologies',
+    url: 'https://learn.kce.ac.in/kce-mou-signing-mechpro-technologies/',
+    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/mou-mechpro-819x1024.jpg',
+},
+{
+    month: 'DEC',
+    day: '11',
+    title: 'Webinar on Enabling RAG-Powered Chatbots Using Intel AI Tools',
+    url: 'https://learn.kce.ac.in/webinar-on-enabling-rag-powered-chatbots-using-intel-ai-tools/',
+    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/RAG-807x1024.jpg',
+},
+{
+    month: 'DEC',
+    day: '10',
+    title: 'TAKSHAK 26: National Level Management Fest at Karpagam College of Engineering',
+    url: 'https://learn.kce.ac.in/takshak-26-national-level-management-fest-at-karpagam-college-of-engineering/',
+    image: 'https://learn.kce.ac.in/wp-content/uploads/2026/12/takshak-1024x724.jpg',
+},
+
 {
     month: 'DEC',
     day: '10',
@@ -712,48 +760,7 @@ const eventsData = [
     title: 'Mexhibit 2027 (15th Edition): National Level Project Model Display Contest',
     url: 'https://learn.kce.ac.in/mexhibit-2027-national-level-project-contest/',
 },
-  {
-    month: 'DEC',
-    day: '23',
-    title: 'ROBODRONES 2026: Robotics and Drone Technology Hackathon',
-    url: 'https://learn.kce.ac.in/robodrones-hackathon-2026/',
-},
-   {
-  month: 'DEC',
-  day: '19',
-  title: 'Sangamam 2026 - Grand Alumni Meet at Karpagam College of Engineering ',
-  url: 'https://learn.kce.ac.in/sangamam-2026-grand-alumni-meet-at-karpagam-college-of-engineering/',
-}, 
-{
-    month: 'DEC',
-    day: '14',
-    title: 'Workshop on Thermal Science Principles in Renewable Energy Systems and Sustainable Energy Technologies',
-    url: 'https://learn.kce.ac.in/thermal-science-renewable-energy-workshop/',
-},
-{
-    month: 'DEC',
-    day: '12',
-    title: 'One Day Faculty Development Programme on AI Tools for Academics and Research',
-    url: 'https://learn.kce.ac.in/ai-tools-for-academics-and-research/',
-}, 
-{
-    month: 'DEC',
-    day: '11',
-    title: 'Workshop on Demystifying the Java Collections',
-    url: 'https://learn.kce.ac.in/workshop-on-demystifying-the-java-collections/',
-},
-{
-    month: 'DEC',
-    day: '11',
-    title: 'MoU Signing with MECHPRO Technologies',
-    url: 'https://learn.kce.ac.in/kce-mou-signing-mechpro-technologies/',
-},  
-{
-    month: 'DEC',
-    day: '11',
-    title: 'Webinar on Enabling RAG-Powered Chatbots Using Intel AI Tools',
-    url: 'https://learn.kce.ac.in/webinar-on-enabling-rag-powered-chatbots-using-intel-ai-tools/',
-},   
+
 
 ];
 
