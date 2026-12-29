@@ -464,7 +464,6 @@
               "The Department of Artificial Intelligence & Data Science at KCE has expert faculty specializing in intelligent systems and data-driven technologies. By integrating research and experiential learning, they empower students to innovate and lead in AI-driven industries."
             ]
           },
-
           {
             "type": "button",
             "text": "View Faculty Members",
@@ -688,6 +687,412 @@
                 }
               ]
             }
+          }
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "data": {
+        "secTitle": "Google Classroom (GCR)",
+        "table": [
+          {
+            "title": "(AY 2025-2026 Even)",
+            "content": [
+              {
+                "head": [
+                  {
+                    "id": "col1",
+                    "label": "Course Code"
+                  },
+                  {
+                    "id": "col2",
+                    "label": "Course Title"
+                  },
+                  {
+                    "id": "col3",
+                    "label": "Google Link"
+                  }
+                ],
+                "data": [
+                  {
+                    "col1": {
+                      "text": "26AD1601"
+                    },
+                    "col2": {
+                      "text": "Python Programming"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODg0NDk3OTcwODAz"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "26AD0301"
+                    },
+                    "col2": {
+                      "text": "Data Science Essentials"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/w/ODc4NDAyOTkyNjY3/t/all"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23ADR201"
+                    },
+                    "col2": {
+                      "text": "Problem Solving with Data Science"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODY5NDgzNTk4NTg0?cjc=krc446xc"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23ITR204"
+                    },
+                    "col2": {
+                      "text": "Data Structure-I"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODY3MjM0MzQ5ODEy?cjc=ai7vddco"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23CSR306"
+                    },
+                    "col2": {
+                      "text": "Java Programming"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/u/1/c/ODU0OTg3NDMxMDk3"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23ITR207"
+                    },
+                    "col2": {
+                      "text": "Fundaments of Database System"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODY3MjI3MDE4NTk3"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23ADR304"
+                    },
+                    "col2": {
+                      "text": "Artificial Intelligence"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/Nzk4MTE2MzQ0Mzky?cjc=lvdp6fh2"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23SMA330"
+                    },
+                    "col2": {
+                      "text": "Discrete Mathematics and Random Process"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/w/ODcxMDU0Njg2NzQ1/t/all"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23SMA306"
+                    },
+                    "col2": {
+                      "text": "Numerical Linear Algebra"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODU1NDQ2MDQ2Nzg0?cjc=udmfbisl"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23ADR506"
+                    },
+                    "col2": {
+                      "text": "Deep Learning"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODY3NzcyMDA0Mjcz"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23ADR507"
+                    },
+                    "col2": {
+                      "text": "Data Visualization"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/r/NzAwMjQ2ODg4NzAy/sort-last-name"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23ADR508"
+                    },
+                    "col2": {
+                      "text": "Big Data Analytics"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODY4MTU5ODk3Mjk4?cjc=e2vu2joa"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23ITO106"
+                    },
+                    "col2": {
+                      "text": "Foundation of Blockchain Technology"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODY4OTU0NjQzNzAz?cjc=6ivezrr3"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23CS0104"
+                    },
+                    "col2": {
+                      "text": "Fundamentals of Serverless Computing"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODU1MTQ1MDM5MjQx?cjc=jl7w7n4f"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23ADP202"
+                    },
+                    "col2": {
+                      "text": "Generative AI"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODY4MzM3NjM2MjEx"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23ADP401"
+                    },
+                    "col2": {
+                      "text": "High Performance Computing"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODY4OTU0MzgwMzk0?cjc=awcezc4c"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23SGE713"
+                    },
+                    "col2": {
+                      "text": "Principles Of Management and Engineering Ethics"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODU1MTg4NzQ2NTQ0?cjc=2fhjgxnx"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23CDR502"
+                    },
+                    "col2": {
+                      "text": "Human Computer Interaction"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODU1Mzk2NDExNDY2?cjc=nefo5cg7"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "23CS0108"
+                    },
+                    "col2": {
+                      "text": "Fundamentals of Green Computing"
+                    },
+                    "col3": {
+                      "text": "Click Here",
+                      "url": "https://classroom.google.com/c/ODY3NjYzMjUxMzIz?cjc=roh2nehq"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "pill-list",
+      "data": {
+        "title": "Google Classroom (GCR) - Pending Semesters",
+        "items": [
+          {
+            "id": 1,
+            "label": "2026-2027 (Even) "
+          },
+          {
+            "id": 2,
+            "label": "2026-2027 (Odd) "
+          },
+          {
+            "id": 3,
+            "label": "2025-2026 (Odd) "
+          }
+        ]
+      }
+    },
+    {
+      "type": "pill-list",
+      "data": {
+        "title": "Course Development through YouTube and Blogs",
+        "items": [
+          {
+            "id": 1,
+            "label": "YouTube Resources "
+          },
+          {
+            "id": 2,
+            "label": "Blog Resources "
+          }
+        ]
+      }
+    },
+    {
+      "type": "pill-list",
+      "data": {
+        "title": "AC Book",
+        "items": [
+          {
+            "id": 1,
+            "label": "R2018 "
+          },
+          {
+            "id": 2,
+            "label": "R2023 "
+          }
+        ]
+      }
+    },
+    {
+      "type": "pill-list",
+      "data": {
+        "title": "Hackathons",
+        "items": [
+          {
+            "id": 1,
+            "label": "2026-2027 "
+          },
+          {
+            "id": 2,
+            "label": "2025-2026 "
+          }
+        ]
+      }
+    },
+    {
+      "type": "double-col-list",
+      "data": {
+        "columns": [
+          {
+            "id": "newsletter",
+            "heading": "Newsletter",
+            "items": [
+              {
+                "id": 1,
+                "label": "2025-2026 (Even) "
+              },
+              {
+                "id": 2,
+                "label": "2025-2026 (Odd) "
+              },
+              {
+                "id": 3,
+                "label": "2024-2025 (Even) "
+              },
+              {
+                "id": 4,
+                "label": "2024-2025 (Odd) "
+              },
+              {
+                "id": 5,
+                "label": "2023-2024 (Even) "
+              },
+              {
+                "id": 6,
+                "label": "2023-2024 (Odd) "
+              },
+              {
+                "id": 7,
+                "label": "2022-2023 (Even) "
+              },
+              {
+                "id": 8,
+                "label": "2022-2023 (Odd) "
+              },
+              {
+                "id": 9,
+                "label": "2021-2022 (Even) "
+              },
+              {
+                "id": 10,
+                "label": "2021-2022 (Odd) "
+              }
+            ]
+          },
+          {
+            "id": "magazine",
+            "heading": "Magazine",
+            "items": [
+              {
+                "id": 1,
+                "label": "2025-2026 "
+              },
+              {
+                "id": 2,
+                "label": "2024-2025 "
+              },
+              {
+                "id": 3,
+                "label": "2023-2024 "
+              },
+              {
+                "id": 4,
+                "label": "2022-2023 "
+              },
+              {
+                "id": 5,
+                "label": "2021-2022 "
+              }
+            ]
           }
         ]
       }
@@ -936,7 +1341,7 @@
         "content": [
           {
             "img": "/images/kce/image-2.jpg",
-            "title": "PROGRAMS",
+            "title": "Courses Offered",
             "subtitle": "B.Tech – Artificial Intelligence and Data Science",
             "desc": "The program is designed to build strong foundations in Artificial Intelligence, Data Science, and intelligent computing to meet current and future industry demands.",
             "counterList": [
@@ -962,8 +1367,8 @@
               },
               {
                 "icon": "/images/kce/academics/lab-icon.svg",
-                "num": "120",
-                "text": "Total Seats"
+                "num": "240",
+                "text": "B.Tech Total Seats"
               }
             ],
             "pointList": [
@@ -976,7 +1381,15 @@
               },
               {
                 "title": "Scope for Higher Studies",
-                "list": ["M.E. / M. Tech. / MBA / M.S. / Researcher"]
+                "list": [
+                  "M.E. / M. Tech. / MBA / M.S. / Researcher"
+                ]
+              },
+              {
+                "title": "Research Programme",
+                "list": [
+                  "Ph.D. – Information and Communication Engineering"
+                ]
               }
             ]
           }
